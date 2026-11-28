@@ -44119,5 +44119,71 @@
     "evidence": "excerpt",
     "id": "voiceflow-voiceflow-com-blog-customer-support-automation",
     "retrievedAt": "2026-11-27T23:15:11.096Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "What working with AI is doing to us",
+    "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+    "publishedAt": "Sat, 28 Nov 2026 11:48:55 GMT",
+    "author": "Fabricio Teixeira",
+    "excerpt": "Essays from designers in the middle of the AI storm. Most conversations about AI in design are about how. How other teams are prototyping with it, how AI is making them more productive, what it’s doing to user research, and what’s happening to the much-chased “design process.” Humankind goes the other way, and looks at what’s shifting inside the people doing the work. This is an experimental series written by designers who are living through this like everyone else, struggling, learning, and unlearning along the way. In a way, it’s also an evolution of the State of UX we used to publish here on the UX Collective at the end of every year. But now, looking inward. We don’t have answers. What we have is a growing list of questions, and they’re probably the best summary of what the series is about: Who are we becoming while the tools make us faster and more sure of ourselves? What do we",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-what-working-with-ai-is-doing-to-us-c0df05190b66-source-r-l4k6xf",
+    "retrievedAt": "2026-11-28T15:59:33.731Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+    "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+    "publishedAt": "Sat, 28 Nov 2026 10:08:00 GMT",
+    "author": "Matt Jedraszczyk",
+    "excerpt": "My story of building human-led process in design. Continue reading on UX Collective »",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-50dhtz",
+    "retrievedAt": "2026-11-28T15:59:33.731Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "The day after a holiday Japan doesn’t have",
+    "url": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
+    "publishedAt": "Sat, 28 Nov 2026 10:06:49 GMT",
+    "author": "Takuma Kakehi",
+    "excerpt": "Japan has over 2,600 registered anniversaries and keeps importing more. Continue reading on UX Collective »",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093-so-911r8o",
+    "retrievedAt": "2026-11-28T15:59:33.731Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "The end of the interface is the beginning of design",
+    "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+    "publishedAt": "Sat, 28 Nov 2026 10:05:49 GMT",
+    "author": "Patrizia Bertini",
+    "excerpt": "AI already builds interfaces without a designer pushing a single pixel. Soon, users will not even see the interfaces we design: their agents will. Design can burn out like a meteor, or go back to what it was always meant to be: solving problems. Design is changing. DesignOps is changing. Our role as humans is changing. Our brains are being rewired. Our ways of working are reinvented every day. Like modern-day Penelopes , we weave during the day, and at night the speed of technology unpicks our work. And we start again. We hang on to what we know, to our familiar ways of thinking and doing. We read books. We search for answers in the wisdom of the past, in what we learnt and in what we have been taught. We live, not rhetorically but factually, in unprecedented times. What we knew about the world has collapsed. For around 300,000 years, our species lived by hunting and gathering. Farming",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-the-end-of-the-interface-is-the-beginning-of-design-69752-7numej",
+    "retrievedAt": "2026-11-28T15:59:33.731Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "Sliding Tiles, a Sticky Note in the Wind and a Clock Full of Shapes: Building Loopsii",
+    "url": "https://tympanus.net/codrops/2026/11/28/loopsii/",
+    "publishedAt": "Sat, 28 Nov 2026 07:12:30 +0000",
+    "author": "Stas Bondar",
+    "excerpt": "How the Loopsii landing page was designed and built, from the first references to its sliding tiles, sticky-note pricing and WebGPU clock.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-11-28-loopsii",
+    "retrievedAt": "2026-11-28T15:59:33.731Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Where Opportunity Takes Root",
+    "url": "https://www.awwwards.com/sites/where-opportunity-takes-root",
+    "publishedAt": "Sat, 28 Nov 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "For many Americans, opportunity feels hidden behind barriers. Gladeye turned Gallup's Where Opportunity Takes Root research into an experience that reveals its insights piece by piece.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-where-opportunity-takes-root",
+    "retrievedAt": "2026-11-28T15:59:33.731Z"
   }
 ]
