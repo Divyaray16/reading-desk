@@ -44207,5 +44207,38 @@
     "evidence": "excerpt",
     "id": "awwwards-awwwards-com-sites-arcs-portfolio",
     "retrievedAt": "2026-11-29T12:59:44.987Z"
+  },
+  {
+    "sourceId": "lukew",
+    "title": "AI Product Evolution: Self-Driving Software",
+    "url": "https://www.lukew.com/ff/2174/ai-product-evolution-self-driving-software",
+    "publishedAt": "Sun, 29 Nov 2026 14:00:00 +0000",
+    "author": "info@lukew.com (Luke Wroblewski)",
+    "excerpt": "Ironically the most stable part of building AI-powered software products over the past few years has been change . Software teams push AI models to their limits. Those limits get addressed by new model releases, which push software teams to do more. That exposes new limitations and the cycle repeats. So where are we now? But first... where have we been? Over the past few years, AI products evolved from models powering features behind the scenes, to people talking directly with models (chat), to models deciding which tools to use and how (agents), to agents coordinating the work of other agents (orchestration). Each made new kinds of AI products possible. The same is true today with a new pattern I'm seeing repeatedly. In the absence of a better name, I've been calling it self-driving software. Self-driving software is an agent orchestration system with access to deep domain-specific",
+    "evidence": "excerpt",
+    "id": "lukew-lukew-com-ff-2174-ai-product-evolution-self-driving-software",
+    "retrievedAt": "2026-11-29T21:15:57.937Z"
+  },
+  {
+    "sourceId": "josh-comeau",
+    "title": "My Favourite Black Friday Deals",
+    "url": "https://www.joshwcomeau.com/blog/black-friday-2026/",
+    "publishedAt": "Sun, 29 Nov 2026 12:15:00 GMT",
+    "author": "Josh W. Comeau",
+    "excerpt": "For many course creators, the Black Friday holiday period is when we offer the biggest discounts of the year, which means it’s a great time to pick up some of the web development courses you’ve had your eye on! This post is a quick round-up of my top 10 picks.",
+    "evidence": "excerpt",
+    "id": "josh-comeau-joshwcomeau-com-blog-black-friday-2026",
+    "retrievedAt": "2026-11-29T21:15:57.937Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "Coding is solved—now what do we do? | Simon Willison",
+    "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+    "publishedAt": "Sun, 29 Nov 2026 13:31:32 GMT",
+    "author": "Lenny Rachitsky",
+    "excerpt": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-coding-is-solvednow-what-do-we-do",
+    "retrievedAt": "2026-11-29T21:15:57.937Z"
   }
 ]
