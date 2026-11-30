@@ -44240,5 +44240,115 @@
     "evidence": "excerpt",
     "id": "lenny-lennysnewsletter-com-p-coding-is-solvednow-what-do-we-do",
     "retrievedAt": "2026-11-29T21:15:57.937Z"
+  },
+  {
+    "sourceId": "smashing",
+    "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+    "url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+    "publishedAt": "Mon, 30 Nov 2026 10:00:00 GMT",
+    "author": "hello@smashingmagazine.com (Cosima Mielke)",
+    "excerpt": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
+    "evidence": "excerpt",
+    "id": "smashing-smashingmagazine-com-2026-11-desktop-wallpaper-calendars-december-2026",
+    "retrievedAt": "2026-11-30T14:57:49.347Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "What AI is doing to us, How to write skills, Are we building better things",
+    "url": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
+    "publishedAt": "Mon, 30 Nov 2026 13:57:47 GMT",
+    "author": "Fabricio Teixeira",
+    "excerpt": "Weekly curated resources for designers — thinkers and makers. This is an experimental series written by designers who are living through this like everyone else, struggling, learning, and unlearning along the way. In a way, it’s also an evolution of the State of UX we used to publish here on the UX Collective at the end of every year. But now, looking inward. What working with AI is doing to us → What can you build when AI has read all your user research? → [Sponsored] We’ll show you live. Dec 7, 3 PM EST: connect Claude, ChatGPT or Gemini to a real research library, explore what it surfaces, and take it into Figma. Hosted by Optimal. Register for the recording if you can’t attend. Editor picks Are we actually building better things? → The great software bazaar. By Dàniel Dalia Who draws the in-betweens? → Authorship has always lived in the decisions. By Alessandro Cofone Lessons from",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-what-ai-is-doing-to-us-how-to-write-skills-are-we-buildin-hlhp9g",
+    "retrievedAt": "2026-11-30T14:57:49.347Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "Shut up and drive",
+    "url": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
+    "publishedAt": "Mon, 30 Nov 2026 11:06:53 GMT",
+    "author": "Rita Kind-Envy",
+    "excerpt": "Our obsession with conversational AI in cars might be making driving less safe; here’s why. Continue reading on UX Collective »",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-shut-up-and-drive-fa07c4318051-source-rss-138adf9c44c-4",
+    "retrievedAt": "2026-11-30T14:57:49.347Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "Anthropic Just Killed AI Agents",
+    "url": "https://uxplanet.org/anthropic-just-killed-ai-agents-becf2631dce8?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Mon, 30 Nov 2026 13:08:27 GMT",
+    "author": "Nick Babich",
+    "excerpt": "Don’t build agents, build skills instead Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-anthropic-just-killed-ai-agents-becf2631dce8-source-rss-819c-m2twvp",
+    "retrievedAt": "2026-11-30T14:57:49.347Z"
+  },
+  {
+    "sourceId": "css-tricks",
+    "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+    "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+    "publishedAt": "Mon, 30 Nov 2026 14:51:09 +0000",
+    "author": "Preethi",
+    "excerpt": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements. CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+    "evidence": "excerpt",
+    "id": "css-tricks-css-tricks-com-css-timeline-scope-multiple-carousels",
+    "retrievedAt": "2026-11-30T14:57:49.347Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+    "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+    "publishedAt": "Mon, 30 Nov 2026 13:04:13 GMT",
+    "author": "Claire Vo",
+    "excerpt": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-my-ai-video-stack-5-workflows-with",
+    "retrievedAt": "2026-11-30T14:57:49.347Z"
+  },
+  {
+    "sourceId": "product-talk",
+    "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+    "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+    "publishedAt": "Mon, 30 Nov 2026 14:00:00 GMT",
+    "author": "Teresa Torres",
+    "excerpt": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together. Each month, I am releasing an in-depth reading guide that includes: The chapters we will be reading A preview of the most important concepts we'll be learning about Short videos you",
+    "evidence": "excerpt",
+    "id": "product-talk-producttalk-org-chs-12-13-managing-discovery-cycles-showing-your-work",
+    "retrievedAt": "2026-11-30T14:57:49.347Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+    "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+    "publishedAt": "Mon, 30 Nov 2026 13:10:00 +0000",
+    "author": "Thomas Macaulay",
+    "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-11-30-1150009-the-download-ai-predi-qwuntu",
+    "retrievedAt": "2026-11-30T14:57:49.347Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "publishedAt": "Mon, 30 Nov 2026 13:00:00 +0000",
+    "author": "Greater Zurich Area",
+    "excerpt": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-11-30-1148915-greater-zurich-a-fron-aboy73",
+    "retrievedAt": "2026-11-30T14:57:49.347Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "AI learns from us. How can we learn from AI?",
+    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+    "publishedAt": "Mon, 30 Nov 2026 10:00:00 +0000",
+    "author": "Grace Huckins",
+    "excerpt": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-11-30-1149877-ai-learns-from-us-how-gvjz1c",
+    "retrievedAt": "2026-11-30T14:57:49.347Z"
   }
 ]
