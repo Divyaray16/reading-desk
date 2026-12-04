@@ -7,7 +7,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -18,7 +18,7 @@
     "items": 40,
     "kept": 40,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "ux-collective",
@@ -28,7 +28,7 @@
     "items": 10,
     "kept": 10,
     "added": 2,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "ux-planet",
@@ -37,8 +37,8 @@
     "ok": true,
     "items": 10,
     "kept": 10,
-    "added": 2,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "added": 1,
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "alistapart",
@@ -48,7 +48,7 @@
     "items": 20,
     "kept": 20,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "baymard",
@@ -58,7 +58,7 @@
     "items": 50,
     "kept": 50,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "uxmatters",
@@ -68,7 +68,7 @@
     "items": 10,
     "kept": 10,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "pair",
@@ -78,7 +78,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -89,7 +89,7 @@
     "items": 11,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "anthropic",
@@ -99,7 +99,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -109,8 +109,8 @@
     "ok": true,
     "items": 20,
     "kept": 18,
-    "added": 2,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "added": 0,
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "amazon-science",
@@ -120,7 +120,7 @@
     "items": 25,
     "kept": 25,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "shumin",
@@ -130,7 +130,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -141,7 +141,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -149,10 +149,10 @@
     "method": "atom",
     "url": "https://www.figma.com/blog/feed/atom.xml",
     "ok": true,
-    "items": 783,
-    "kept": 778,
+    "items": 784,
+    "kept": 779,
     "added": 1,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "stripe",
@@ -162,17 +162,17 @@
     "items": 10,
     "kept": 10,
     "added": 1,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "linear",
     "method": "rss",
     "url": "https://linear.app/rss/now.xml",
     "ok": true,
-    "items": 65,
-    "kept": 65,
-    "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "items": 66,
+    "kept": 66,
+    "added": 1,
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "bradfrost",
@@ -182,7 +182,7 @@
     "items": 20,
     "kept": 20,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "lukew",
@@ -192,7 +192,7 @@
     "items": 15,
     "kept": 15,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "intercom",
@@ -202,7 +202,7 @@
     "items": 20,
     "kept": 19,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "julie-zhuo",
@@ -212,7 +212,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 403"
   },
   {
@@ -222,18 +222,19 @@
     "ok": true,
     "items": 100,
     "kept": 100,
-    "added": 2,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "added": 3,
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "measuringu",
-    "method": "rss",
-    "url": "https://measuringu.com/feed/",
-    "ok": true,
-    "items": 10,
-    "kept": 10,
+    "method": "feed",
+    "url": "https://measuringu.com/feed.xml",
+    "ok": false,
+    "items": 0,
+    "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z",
+    "error": "HTTP 403"
   },
   {
     "sourceId": "ixdf",
@@ -243,7 +244,7 @@
     "items": 20,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "usabilitygeek",
@@ -253,17 +254,17 @@
     "items": 10,
     "kept": 10,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "dovetail",
     "method": "rss",
     "url": "https://dovetail.com/blog/rss.xml",
     "ok": true,
-    "items": 105,
-    "kept": 104,
+    "items": 106,
+    "kept": 105,
     "added": 1,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "usertesting",
@@ -273,7 +274,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "user-interviews",
@@ -283,7 +284,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 500"
   },
   {
@@ -294,7 +295,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -305,7 +306,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 403"
   },
   {
@@ -316,7 +317,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -326,8 +327,8 @@
     "ok": true,
     "items": 10,
     "kept": 10,
-    "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "added": 1,
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "carbon",
@@ -337,7 +338,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -348,7 +349,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -359,7 +360,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "Response was not RSS or Atom."
   },
   {
@@ -370,7 +371,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -381,7 +382,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -392,7 +393,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -403,7 +404,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -414,7 +415,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -425,7 +426,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -436,7 +437,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "Response was not RSS or Atom."
   },
   {
@@ -446,8 +447,8 @@
     "ok": true,
     "items": 30,
     "kept": 30,
-    "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "added": 1,
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "josh-comeau",
@@ -457,7 +458,7 @@
     "items": 91,
     "kept": 89,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "codrops",
@@ -467,7 +468,7 @@
     "items": 10,
     "kept": 10,
     "added": 1,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "css-tricks",
@@ -477,17 +478,17 @@
     "items": 15,
     "kept": 15,
     "added": 1,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "awwwards",
     "method": "feed",
-    "url": "https://www.awwwards.com/feed.xml",
+    "url": "https://www.awwwards.com/atom.xml",
     "ok": false,
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "fetch failed"
   },
   {
@@ -498,18 +499,18 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
     "sourceId": "page-flows",
     "method": "feed",
-    "url": "https://pageflows.com/feed.xml",
+    "url": "https://pageflows.com/atom.xml",
     "ok": false,
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 403"
   },
   {
@@ -520,7 +521,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -531,7 +532,7 @@
     "items": 142,
     "kept": 141,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "lenny",
@@ -541,7 +542,7 @@
     "items": 20,
     "kept": 20,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "product-talk",
@@ -551,7 +552,7 @@
     "items": 15,
     "kept": 14,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "svpg",
@@ -561,7 +562,7 @@
     "items": 15,
     "kept": 15,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "mind-the-product",
@@ -571,7 +572,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -582,7 +583,7 @@
     "items": 15,
     "kept": 15,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "sdn",
@@ -592,7 +593,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -603,7 +604,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -614,7 +615,7 @@
     "items": 10,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "thoughtworks",
@@ -624,7 +625,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -635,7 +636,7 @@
     "items": 10,
     "kept": 10,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "anthropic-engineering",
@@ -645,7 +646,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -653,10 +654,10 @@
     "method": "rss",
     "url": "https://openai.com/news/rss.xml",
     "ok": true,
-    "items": 1437,
-    "kept": 1299,
-    "added": 3,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "items": 1444,
+    "kept": 1306,
+    "added": 7,
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "openai-research",
@@ -666,7 +667,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -677,7 +678,7 @@
     "items": 129,
     "kept": 30,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "deepmind",
@@ -687,7 +688,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -698,17 +699,17 @@
     "items": 10,
     "kept": 10,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "huggingface",
     "method": "rss",
     "url": "https://huggingface.co/blog/feed.xml",
     "ok": true,
-    "items": 924,
+    "items": 926,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "langchain",
@@ -718,7 +719,7 @@
     "items": 99,
     "kept": 98,
     "added": 1,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "llamaindex",
@@ -728,7 +729,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -738,8 +739,8 @@
     "ok": true,
     "items": 430,
     "kept": 429,
-    "added": 1,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "added": 0,
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "botpress",
@@ -749,7 +750,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -760,7 +761,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -771,7 +772,7 @@
     "items": 10,
     "kept": 10,
     "added": 3,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "content-design-london",
@@ -781,7 +782,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -792,7 +793,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -803,7 +804,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -814,7 +815,7 @@
     "items": 9,
     "kept": 8,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "google-style",
@@ -824,7 +825,7 @@
     "items": 0,
     "kept": 0,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z",
+    "checkedAt": "2026-12-04T00:50:33.561Z",
     "error": "HTTP 404"
   },
   {
@@ -835,7 +836,7 @@
     "items": 10,
     "kept": 10,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "webaim",
@@ -845,7 +846,7 @@
     "items": 10,
     "kept": 10,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "a11y-project",
@@ -855,7 +856,7 @@
     "items": 65,
     "kept": 60,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "deque",
@@ -865,7 +866,7 @@
     "items": 10,
     "kept": 10,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   },
   {
     "sourceId": "fable",
@@ -875,6 +876,6 @@
     "items": 10,
     "kept": 10,
     "added": 0,
-    "checkedAt": "2026-12-02T23:58:07.657Z"
+    "checkedAt": "2026-12-04T00:50:33.561Z"
   }
 ]
