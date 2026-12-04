@@ -45329,5 +45329,93 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-03-1150629-the-download-wind-sol-xs43d7",
     "retrievedAt": "2026-12-04T00:50:33.561Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "The people who hold design systems together",
+    "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+    "publishedAt": "Fri, 04 Dec 2026 12:18:47 GMT",
+    "author": "Chris R Becker",
+    "excerpt": "A discussion of the role of “glue people” in design systems Continue reading on UX Collective »",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-the-people-who-hold-design-systems-together-5cca9f694111-hqcd0x",
+    "retrievedAt": "2026-12-04T13:30:44.631Z"
+  },
+  {
+    "sourceId": "amazon-science",
+    "title": "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted",
+    "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+    "publishedAt": "Fri, 04 Dec 2026 00:13:54 GMT",
+    "author": "",
+    "excerpt": "Trainium4's in-hardware computed-permutation trellis coding reaches 98% of the theoretical precision limit, so developers get cheaper, faster tokens without the quality loss that low-precision formats usually bring.",
+    "evidence": "excerpt",
+    "id": "amazon-science-amazon-science-blog-aws-trainium4-delivers-the-full-value-of-4-bit-a-1dz656",
+    "retrievedAt": "2026-12-04T13:30:44.631Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "Directing a Free Fall: A Glass Avatar, a Helix of Work and a Hidden Pixel Game for 6G Studio",
+    "url": "https://tympanus.net/codrops/2026/12/04/6g-studio-portfolio/",
+    "publishedAt": "Fri, 04 Dec 2026 12:03:37 +0000",
+    "author": "Evan Fasquelle",
+    "excerpt": "How 6G Studio's portfolio was built with Claude Code and Three.js, around a 3D avatar made in Meshy.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-12-04-6g-studio-portfolio",
+    "retrievedAt": "2026-12-04T13:30:44.631Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Garcy Studio",
+    "url": "https://www.awwwards.com/sites/garcy-studio",
+    "publishedAt": "Fri, 04 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "An independent design studio brought to life through playful interactions, analog textures and an infinite portfolio. A digital expression of our belief: joy through design.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-garcy-studio",
+    "retrievedAt": "2026-12-04T13:30:44.631Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Kiss Branding",
+    "url": "https://www.awwwards.com/sites/kiss-branding",
+    "publishedAt": "Thu, 03 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "Brand strategy and identity for founder-led and investor-backed businesses at the moments that matter.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-kiss-branding",
+    "retrievedAt": "2026-12-04T13:30:44.631Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Casa Momo",
+    "url": "https://www.awwwards.com/sites/casa-momo",
+    "publishedAt": "Wed, 02 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "An immersive site for Casa Momo's designer apartments, beautifully capturing their warm, quiet minimalist aesthetic.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-casa-momo",
+    "retrievedAt": "2026-12-04T13:30:44.631Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Here’s how AI is hijacking the drug industry from the inside",
+    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000",
+    "author": "Antonio Regalado",
+    "excerpt": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-04-1150713-heres-how-ai-is-hijac-0er13y",
+    "retrievedAt": "2026-12-04T13:30:44.631Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+    "publishedAt": "Fri, 04 Dec 2026 10:00:00 +0000",
+    "author": "David Hambling",
+    "excerpt": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-04-1150807-air-breathing-electri-01xx96",
+    "retrievedAt": "2026-12-04T13:30:44.631Z"
   }
 ]
