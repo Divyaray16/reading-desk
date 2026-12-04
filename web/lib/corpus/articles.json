@@ -45417,5 +45417,115 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-04-1150807-air-breathing-electri-01xx96",
     "retrievedAt": "2026-12-04T13:30:44.631Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "RIGHT Way to Build Claude Apps",
+    "url": "https://uxplanet.org/right-way-to-build-claude-apps-726d45ec6da1?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Fri, 04 Dec 2026 14:22:32 GMT",
+    "author": "Nick Babich",
+    "excerpt": "Anthropic recently launched Claude Apps, the ability to create your own desktop apps using Claude, and this feature has created a lot of… Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-right-way-to-build-claude-apps-726d45ec6da1-source-rss-819cc-re7eyt",
+    "retrievedAt": "2026-12-04T21:50:49.835Z"
+  },
+  {
+    "sourceId": "ibm-research",
+    "title": "A lightweight way to steer AI models carries a hidden cost",
+    "url": "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost",
+    "publishedAt": "Fri, 04 Dec 2026 18:15:00 GMT",
+    "author": "",
+    "excerpt": "Activation steering can improve AI models without retraining, but those gains make models more vulnerable to jailbreaks.",
+    "evidence": "excerpt",
+    "id": "ibm-research-research-ibm-com-blog-a-lightweight-way-to-steer-ai-models-carries-a-h-x7iodw",
+    "retrievedAt": "2026-12-04T21:50:49.835Z"
+  },
+  {
+    "sourceId": "ibm-research",
+    "title": "IBM is open sourcing CoFrNets",
+    "url": "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets",
+    "publishedAt": "Fri, 04 Dec 2026 17:00:00 GMT",
+    "author": "",
+    "excerpt": "Researchers can now explore continued fraction networks, with applications in generative modeling and beyond.",
+    "evidence": "excerpt",
+    "id": "ibm-research-research-ibm-com-blog-ibm-is-open-sourcing-cofrnets",
+    "retrievedAt": "2026-12-04T21:50:49.835Z"
+  },
+  {
+    "sourceId": "bradfrost",
+    "title": "(2) Shelf Detector: Full Tutorial - YouTube",
+    "url": "https://bradfrost.com/links/post/2-shelf-detector-full-tutorial-youtube/",
+    "publishedAt": "2026-12-04T00:00:00Z",
+    "author": "",
+    "excerpt": "<p><a href=\"https://www.youtube.com/watch?v=gp6GDzq22W0\">(2) Shelf Detector: Full Tutorial - YouTube</a></p> <p>This is cool! <a href=\"https://www.librarything.com/\">LibraryThing</a> is \"a home for your books\", and they made a “Shelf Detector”: upload photos of your bookshelf and it will recognize your books and organize them.</p> <p>https://www.youtube.com/watch?v=gp6GDzq22W0</p>",
+    "evidence": "excerpt",
+    "id": "bradfrost-bradfrost-com-links-post-2-shelf-detector-full-tutorial-youtube",
+    "retrievedAt": "2026-12-04T21:50:49.835Z"
+  },
+  {
+    "sourceId": "bradfrost",
+    "title": "FM-1st Groove",
+    "url": "https://bradfrost.com/blog/post/fm-1st-groove/",
+    "publishedAt": "2026-12-04T00:00:00Z",
+    "author": "",
+    "excerpt": "<p>So about 5 people talked me into buying an <a href=\"https://www.cuvave.com/product?id=fm-1\">FM-1 synthesizer</a>, in part because it’s reasonably priced ($60!), but more importantly because the world has been creating (vibe coding?) firmware for it. <a href=\"https://thefirmwarehub.com/\">This website</a> rounds everyone’s firmware up and makes it super easy to load onto the machine.</p> <p>Here’s my first jam with it:</p> <ed-r-video-embed> <iframe src=\"https://www.youtube.com/embed/Q4-TWU81GmE\" title=\"YouTube video: FM-1st Groove\" loading=\"lazy\" allowfullscreen=\"\"></iframe> </ed-r-video-embed>",
+    "evidence": "excerpt",
+    "id": "bradfrost-bradfrost-com-blog-post-fm-1st-groove",
+    "retrievedAt": "2026-12-04T21:50:49.835Z"
+  },
+  {
+    "sourceId": "nvidia",
+    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+    "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+    "publishedAt": "2026-12-04T17:49:23Z",
+    "author": "Rajath Narasimha",
+    "excerpt": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+    "evidence": "excerpt",
+    "id": "nvidia-developer-nvidia-com-blog-how-nvidia-nim-tuning-delivers-2x-throughput-for-o-pn8em5",
+    "retrievedAt": "2026-12-04T21:50:49.835Z"
+  },
+  {
+    "sourceId": "nvidia",
+    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+    "publishedAt": "2026-12-04T16:00:00Z",
+    "author": "Connor Pedersen",
+    "excerpt": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+    "evidence": "excerpt",
+    "id": "nvidia-developer-nvidia-com-blog-measure-gpu-compute-efficiency-at-scale-with-nvidi-490p6p",
+    "retrievedAt": "2026-12-04T21:50:49.835Z"
+  },
+  {
+    "sourceId": "css-tricks",
+    "title": "Strings in text-overflow: A Win for Truncated Text!",
+    "url": "https://css-tricks.com/css-text-overflow-strings/",
+    "publishedAt": "Fri, 04 Dec 2026 14:58:11 +0000",
+    "author": "Daniel Schwarz",
+    "excerpt": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+    "evidence": "excerpt",
+    "id": "css-tricks-css-tricks-com-css-text-overflow-strings",
+    "retrievedAt": "2026-12-04T21:50:49.835Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "publishedAt": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "author": "",
+    "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-expanding-ai-access-california-government",
+    "retrievedAt": "2026-12-04T21:50:49.835Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+    "publishedAt": "Fri, 04 Dec 2026 13:10:00 +0000",
+    "author": "Thomas Macaulay",
+    "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-04-1150892-the-download-air-brea-jd8d1f",
+    "retrievedAt": "2026-12-04T21:50:49.835Z"
   }
 ]
