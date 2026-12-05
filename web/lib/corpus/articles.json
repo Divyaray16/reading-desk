@@ -45571,5 +45571,38 @@
     "evidence": "excerpt",
     "id": "awwwards-awwwards-com-sites-pda-architecture",
     "retrievedAt": "2026-12-05T13:00:00.793Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "Hiring Me, Not My Team: Nick de Jardine on Running Grafik as a One-Person Practice",
+    "url": "https://tympanus.net/codrops/2026/12/05/grafik/",
+    "publishedAt": "Sat, 05 Dec 2026 14:07:59 +0000",
+    "author": "Nick de Jardine",
+    "excerpt": "A Commodore 64, a 1996 HTML class, and fourteen years of designing and building every Grafik website from first idea to launch.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-12-05-grafik",
+    "retrievedAt": "2026-12-05T21:14:51.414Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+    "publishedAt": "Sat, 05 Dec 2026 17:02:08 GMT",
+    "author": "Kiyani",
+    "excerpt": "👋 Hello and welcome to this week’s edition of ✨ Community Wisdom ✨ a subscriber-only email, delivered every Saturday, highlighting the most helpful conversations in our members-only Slack community . Read more",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-community-wisdom-missing-the-joy",
+    "retrievedAt": "2026-12-05T21:14:51.414Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "publishedAt": "Sat, 05 Dec 2026 09:00:00 GMT",
+    "author": "",
+    "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-joint-statement-recent-advances-cryptography",
+    "retrievedAt": "2026-12-05T21:14:51.414Z"
   }
 ]
