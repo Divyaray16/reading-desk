@@ -45560,5 +45560,16 @@
     "evidence": "excerpt",
     "id": "openai-news-openai-com-business-customer-stories-sierra-internal-ai-codex",
     "retrievedAt": "2026-12-05T03:23:16.506Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "PDA Architecture",
+    "url": "https://www.awwwards.com/sites/pda-architecture",
+    "publishedAt": "Sat, 05 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "PDA Architecture is a Paris-based architecture and interior design studio specializing in the transformation of existing buildings.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-pda-architecture",
+    "retrievedAt": "2026-12-05T13:00:00.793Z"
   }
 ]
