@@ -45626,5 +45626,49 @@
     "evidence": "excerpt",
     "id": "awwwards-awwwards-com-sites-monet-100",
     "retrievedAt": "2026-12-06T11:43:13.840Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "A forklift to pick a daisy",
+    "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
+    "publishedAt": "Sun, 06 Dec 2026 16:00:54 GMT",
+    "author": "Jon Sabutis",
+    "excerpt": "Many AI features are replacing small tools that worked. The software worth building gets out of the way and lets the work get done. Illustration by Jon Sabutis. Made with GPT Astra. There is a kind of software I love, and it is getting harder to find. It does one job. It opens fast. It is the same tomorrow as it was today. After a week you stop noticing it, which is the best thing anyone can say about a tool. Over the past year many of those tools have been swapped out, one after another, for something much larger. The strip of words above my keyboard. The voice assistant on my grandmother’s phone. The play button in my music app. Each now has a language model standing in front of it or in place of it, often several gigabytes of machinery that can take longer to do what the small thing did. This feels like a forklift to pick a daisy. The forklift is impressive. It is also the wrong size",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-a-forklift-to-pick-a-daisy-5e3664708204-source-rss-138adf9c44c-4",
+    "retrievedAt": "2026-12-06T19:57:38.680Z"
+  },
+  {
+    "sourceId": "smart-interface",
+    "title": "Breaking Out Of The Infinite Scroll (For Children)",
+    "url": "https://smart-interface-design-patterns.com/articles/good-tech-for-children/",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 +0000",
+    "author": "Vitaly Friedman",
+    "excerpt": "<p>Do you remember the times when social feeds had an actual end? You would reach the last post from your friends, and that would be it — because there would be literally nothing else to see. This changed with <strong>endless algorithmic feeds</strong>.</p> <p>And over time, they became very, very good at capturing attention and making people scroll, for hours, every day and every night.</p> <p>But something is happening in an attempt to change that. Not blocking technology, but shaping the experience in a way to <strong>help people connect, rather than consume</strong>. And if you are looking for holiday gifts, there are a few fantastic options for children and young adults.</p> <figure class=\"c-article__image u-flow--xs\"> <a href=\"https://www.smartphonefreechildhood.org/good-tech-guide\"> <img",
+    "evidence": "excerpt",
+    "id": "smart-interface-smart-interface-design-patterns-com-articles-good-tech-for-children",
+    "retrievedAt": "2026-12-06T19:57:38.680Z"
+  },
+  {
+    "sourceId": "smart-interface",
+    "title": "Designer's Guide To AI Evals",
+    "url": "https://smart-interface-design-patterns.com/articles/ai-evals-for-designers/",
+    "publishedAt": "Thu, 03 Dec 2026 00:00:00 +0000",
+    "author": "Vitaly Friedman",
+    "excerpt": "<p><strong>AI evals</strong> often sound very cryptic and almost mystical. Every time we launch AI features or AI products, they are a part of the conversation, but it's rarely clear what they actually mean — especially for designers.</p> <p>AI evals are simply <strong>\"evaluation\" test suites</strong>. We can't test AI features in the same way we test non-AI software as it behaves differently every time we run them. So when we evaluate the <strong>quality of AI UX</strong>, evals tell us if AI behaves in a way we would like it to behave — on representative tasks, over time.</p> <h2 id=\"ai-evals-lab\" tabindex=\"-1\">AI Evals Lab <a class=\"header-anchor\" href=\"https://smart-interface-design-patterns.com/articles/ai-evals-for-designers/#ai-evals-lab\">#</a></h2> <p>So what does it look like in practice? <a href=\"https://evals-lab.com/\">AI Evals Lab</a> is a <strong>free interactive",
+    "evidence": "excerpt",
+    "id": "smart-interface-smart-interface-design-patterns-com-articles-ai-evals-for-designers",
+    "retrievedAt": "2026-12-06T19:57:38.680Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+    "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+    "publishedAt": "Sun, 06 Dec 2026 13:31:28 GMT",
+    "author": "Lenny Rachitsky",
+    "excerpt": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-inside-techs-fastest-growing-role",
+    "retrievedAt": "2026-12-06T19:57:38.680Z"
   }
 ]
