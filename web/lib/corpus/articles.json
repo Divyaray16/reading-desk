@@ -45604,5 +45604,27 @@
     "evidence": "excerpt",
     "id": "openai-news-openai-com-index-joint-statement-recent-advances-cryptography",
     "retrievedAt": "2026-12-05T21:14:51.414Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "Look Harder: Anton Sokolov on Memory, Tokyo and the Worlds He Builds",
+    "url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+    "publishedAt": "Sun, 06 Dec 2026 08:51:41 +0000",
+    "author": "Manoela Ilic",
+    "excerpt": "Tokyo-based designer Anton Sokolov on keeping a journal in 3D, building his own tools, and rebuilding the places he can no longer walk back into.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-12-06-anton-sokolov-look-harder",
+    "retrievedAt": "2026-12-06T11:43:13.840Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Monet 100",
+    "url": "https://www.awwwards.com/sites/monet-100",
+    "publishedAt": "Sun, 06 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "A hundred years after Claude Monet's death, walk on water through his paintings into the room of Water Lilies.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-monet-100",
+    "retrievedAt": "2026-12-06T11:43:13.840Z"
   }
 ]
