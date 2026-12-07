@@ -45670,5 +45670,16 @@
     "evidence": "excerpt",
     "id": "lenny-lennysnewsletter-com-p-inside-techs-fastest-growing-role",
     "retrievedAt": "2026-12-06T19:57:38.680Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "The unreasonable effectiveness of ticketing systems for agents",
+    "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+    "publishedAt": "Sun, 06 Dec 2026 22:21:11 GMT",
+    "author": "",
+    "excerpt": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-unreasonable-effectiveness-of-ticketing-systems-for-agents",
+    "retrievedAt": "2026-12-07T01:49:19.700Z"
   }
 ]
