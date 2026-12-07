@@ -45681,5 +45681,27 @@
     "evidence": "excerpt",
     "id": "langchain-langchain-com-blog-unreasonable-effectiveness-of-ticketing-systems-for-agents",
     "retrievedAt": "2026-12-07T01:49:19.700Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "How the Top 1% Use Claude",
+    "url": "https://uxplanet.org/how-the-top-1-use-claude-210f7cbf23c9?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Mon, 07 Dec 2026 09:52:07 GMT",
+    "author": "Nick Babich",
+    "excerpt": "Anthropic recently published a few studies showing how the top 1% of users use Claude, and the habits of 1% clearly prove that it’s… Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-how-the-top-1-use-claude-210f7cbf23c9-source-rss-819cc2aaeee0-4",
+    "retrievedAt": "2026-12-07T11:04:41.785Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "premotio",
+    "url": "https://www.awwwards.com/sites/premotio",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "premotio turns finished design into polished motion without sending you into a video editor. Pick a preset, drop in your work and export a looping video.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-premotio",
+    "retrievedAt": "2026-12-07T11:04:41.785Z"
   }
 ]
