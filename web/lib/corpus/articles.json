@@ -45703,5 +45703,137 @@
     "evidence": "excerpt",
     "id": "awwwards-awwwards-com-sites-premotio",
     "retrievedAt": "2026-12-07T11:04:41.785Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "Why do we hate greed but love getting rich?",
+    "url": "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b?source=rss----138adf9c44c---4",
+    "publishedAt": "Mon, 07 Dec 2026 20:12:34 GMT",
+    "author": "Nicole Alexandra Michaelis",
+    "excerpt": "Maybe it’s time we stopped pretending and used the same word for everyone The greedy dragon of our times, Uniqlo vest and all (made with Claude) The only cardinal sin we throw parties for. We learn early that greed is ugly. It’s the dragon asleep on the gold, the man in the top hat on the Monopoly box, the annoying kid in school who takes the last two cookies and licks a third so nobody else will want it. My favorite, maybe most vivid example: Scrooge McDuck going for dives in his room filled with gold while the ducks around him are barely scraping by. We teach this in picture books, tuck the children in, and then open LinkedIn, where we applaud a stranger who is proudly announcing that he went from zero to eight figures in eighteen months and would love to sell us the framework. It’s quite bizarre when you think about it. Which we mostly don’t. Why? Greed is a deadly sin, one of the",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b-s-pqka1e",
+    "retrievedAt": "2026-12-08T01:27:34.024Z"
+  },
+  {
+    "sourceId": "baymard",
+    "title": "The Baymard Ecommerce UX Awards 2026 - Recognizing the Top 1% of Sites",
+    "url": "https://baymard.com/blog/ux-awards-2026",
+    "publishedAt": "Mon, 07 Dec 2026 11:00:00 GMT",
+    "author": "Christian Holst",
+    "excerpt": "As 2026 comes to a close, we’re showcasing the top 1% of ecommerce sites in the Baymard Ecommerce UX Awards 2026. View the list of this year's winners.",
+    "evidence": "excerpt",
+    "id": "baymard-baymard-com-blog-ux-awards-2026",
+    "retrievedAt": "2026-12-08T01:27:34.024Z"
+  },
+  {
+    "sourceId": "ibm-research",
+    "title": "Dynamic short convolutions: a new primitive for transformers",
+    "url": "https://research.ibm.com/blog/dynamic-short-convolutions-a-new-primitive-for-transformers",
+    "publishedAt": "Mon, 07 Dec 2026 14:00:00 GMT",
+    "author": "",
+    "excerpt": "This new lightweight primitive for Transformers can yield a 1.33x to 1.60x compute advantage over standard models with relatively little training overhead.",
+    "evidence": "excerpt",
+    "id": "ibm-research-research-ibm-com-blog-dynamic-short-convolutions-a-new-primitive-for-t-e6qcca",
+    "retrievedAt": "2026-12-08T01:27:34.024Z"
+  },
+  {
+    "sourceId": "ibm-research",
+    "title": "How atomic clocks keep time",
+    "url": "https://research.ibm.com/blog/how-atomic-clocks-keep-time",
+    "publishedAt": "Mon, 07 Dec 2026 13:00:00 GMT",
+    "author": "",
+    "excerpt": "And here’s how researchers are making them small enough to go anywhere.",
+    "evidence": "excerpt",
+    "id": "ibm-research-research-ibm-com-blog-how-atomic-clocks-keep-time",
+    "retrievedAt": "2026-12-08T01:27:34.024Z"
+  },
+  {
+    "sourceId": "builder",
+    "title": "Every Grok Build (Cursor) Update From November 2026, Explained",
+    "url": "https://www.builder.io/blog/cursor-updates",
+    "publishedAt": "Mon, 07 Dec 2026 19:00:00 GMT",
+    "author": "",
+    "excerpt": "Grok Build’s November 2026 updates explained: Cursor’s rename and new plans, the 2.0 CLI, Live Apps, voice chat with agents, multiplayer Projects and more.",
+    "evidence": "excerpt",
+    "id": "builder-builder-io-blog-cursor-updates",
+    "retrievedAt": "2026-12-08T01:27:34.024Z"
+  },
+  {
+    "sourceId": "css-tricks",
+    "title": "Let’s Create random() CSS Shapes",
+    "url": "https://css-tricks.com/random-css-shapes/",
+    "publishedAt": "Mon, 07 Dec 2026 15:08:32 +0000",
+    "author": "Temani Afif",
+    "excerpt": "In case you missed it, we got a new random() ! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+    "evidence": "excerpt",
+    "id": "css-tricks-css-tricks-com-random-css-shapes",
+    "retrievedAt": "2026-12-08T01:27:34.024Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+    "publishedAt": "Mon, 07 Dec 2026 16:01:47 GMT",
+    "author": "Lenny Rachitsky",
+    "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-how-i-ai-how-two-basketball-coaches",
+    "retrievedAt": "2026-12-08T01:27:34.024Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+    "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+    "publishedAt": "Mon, 07 Dec 2026 13:02:54 GMT",
+    "author": "Claire Vo",
+    "excerpt": "Watch now (41 mins) | 🎙️ Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-how-two-basketball-coaches-built",
+    "retrievedAt": "2026-12-08T01:27:34.024Z"
+  },
+  {
+    "sourceId": "product-talk",
+    "title": "Chs. 14 & 15: Start Small and Iterate",
+    "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
+    "publishedAt": "Mon, 07 Dec 2026 14:00:00 GMT",
+    "author": "Teresa Torres",
+    "excerpt": "We made it! After a full year of reading Continuous Discovery Habits together, we've arrived at the final month of our book club. This December, we're reading the book's closing chapters—a powerful reminder that while this book may be ending, your continuous",
+    "evidence": "excerpt",
+    "id": "product-talk-producttalk-org-chs-14-15-start-small-and-iterate",
+    "retrievedAt": "2026-12-08T01:27:34.024Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "publishedAt": "Mon, 07 Dec 2026 18:28:21 +0000",
+    "author": "James O'Donnell",
+    "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-07-1151431-ais-cryptography-scar-m5vgfs",
+    "retrievedAt": "2026-12-08T01:27:34.024Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+    "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+    "publishedAt": "Mon, 07 Dec 2026 13:10:00 +0000",
+    "author": "Thomas Macaulay",
+    "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-07-1151275-the-download-openai-c-mxqjgf",
+    "retrievedAt": "2026-12-08T01:27:34.024Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "publishedAt": "Mon, 07 Dec 2026 11:21:08 +0000",
+    "author": "Will Douglas Heaven",
+    "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-07-1151253-openais-chief-scienti-fh1ndt",
+    "retrievedAt": "2026-12-08T01:27:34.024Z"
   }
 ]
