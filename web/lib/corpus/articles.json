@@ -46143,5 +46143,38 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-08-1151583-the-download-the-down-s4gv99",
     "retrievedAt": "2026-12-08T23:56:52.539Z"
+  },
+  {
+    "sourceId": "figma",
+    "title": "Inside a Figma PM’s AI toolkit",
+    "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+    "publishedAt": "2026-12-09T00:04:00.000Z",
+    "author": "",
+    "excerpt": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his experiments became a shared toolkit for other PMs.",
+    "evidence": "excerpt",
+    "id": "figma-figma-com-blog-inside-a-figma-pms-ai-toolkit",
+    "retrievedAt": "2026-12-09T10:23:34.339Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Griflan Labs",
+    "url": "https://www.awwwards.com/sites/griflan-labs",
+    "publishedAt": "Wed, 09 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "Griflan Labs is an experimental, bird’s-eye view of our work, a fresh way to show the range of brands, digital experiences, and products we create through the Griflan lens.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-griflan-labs",
+    "retrievedAt": "2026-12-09T10:23:34.339Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+    "url": "https://www.langchain.com/blog/citizen-evaluator-developer",
+    "publishedAt": "Wed, 09 Dec 2026 05:04:01 GMT",
+    "author": "",
+    "excerpt": "To get agents into production successfully, SMEs also need to evaluate and improve agent behavior over time. We call this role the Citizen Evaluator. Learn more.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-citizen-evaluator-developer",
+    "retrievedAt": "2026-12-09T10:23:34.339Z"
   }
 ]
