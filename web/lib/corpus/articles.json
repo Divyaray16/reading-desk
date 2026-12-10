@@ -46176,5 +46176,192 @@
     "evidence": "excerpt",
     "id": "langchain-langchain-com-blog-citizen-evaluator-developer",
     "retrievedAt": "2026-12-09T10:23:34.339Z"
+  },
+  {
+    "sourceId": "smashing",
+    "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+    "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+    "publishedAt": "Wed, 09 Dec 2026 11:00:00 GMT",
+    "author": "hello@smashingmagazine.com (Cosima Mielke)",
+    "excerpt": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
+    "evidence": "excerpt",
+    "id": "smashing-smashingmagazine-com-2026-12-maturing-design-systems-pre-release",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "Temp love: why de-slopping comes too late",
+    "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
+    "publishedAt": "Wed, 09 Dec 2026 22:01:28 GMT",
+    "author": "Mathieu Poli",
+    "excerpt": "In film, people fall for the temp music. In design, we fall for the AI’s first mockup. Claude, Anthropic’s assistant, helped me write this article and run the test. The ideas and the final edit are mine. The music that was meant to go Director Denis Villeneuve has a rule: he tries to edit his films without music. With his editor, Joe Walker, he wants to keep a fresh ear . When composer Jóhann Jóhannsson received the first cut of Sicario , there was no temp music in it at all . Arrival was the exception. The opening scene was cut very early to a piece by Max Richter, “On the Nature of Daylight”. Jóhannsson wrote his own version, a very different one, because he did not want to write an imitation. Villeneuve kept Richter. Jóhannsson, speaking to SlashFilm , thought it was the right call. The piece opens and closes the film. That place came at a price: the Academy ruled the original score",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-temp-love-why-de-slopping-comes-too-late-20179c9fbcdc-sou-xtfdqt",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "AI slop has an author",
+    "url": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+    "publishedAt": "Wed, 09 Dec 2026 21:55:58 GMT",
+    "author": "Tiina Golub",
+    "excerpt": "When AI-assisted work is sloppy, is it the tool that should get the blame? Continue reading on UX Collective »",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-ai-slop-has-an-author-d4b12d6cf058-source-rss-138adf9c44c-4",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "Nano Banana 3 for Product Designers",
+    "url": "https://uxplanet.org/nano-banana-3-for-product-designers-a50332d9f43a?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Wed, 09 Dec 2026 13:29:23 GMT",
+    "author": "Nick Babich",
+    "excerpt": "Google released Nano Banana 3 on December 8, 2026, and it’s arguably the best Nano Banana upgrade for product designers so far. Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-nano-banana-3-for-product-designers-a50332d9f43a-source-rss-1ld354",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "ibm-research",
+    "title": "Wellcome Leap launches Quantum for Bio 2.0, IBM to support",
+    "url": "https://research.ibm.com/blog/q4bio-2-0",
+    "publishedAt": "Wed, 09 Dec 2026 14:00:00 GMT",
+    "author": "",
+    "excerpt": "IBM will give research teams in Wellcome Leap's new $40 million program access to its quantum computers.",
+    "evidence": "excerpt",
+    "id": "ibm-research-research-ibm-com-blog-q4bio-2-0",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "figma",
+    "title": "How leaders are approaching AI adoption that endures",
+    "url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
+    "publishedAt": "2026-12-09T19:00:00.000Z",
+    "author": "",
+    "excerpt": "Figma’s Director of AI Model Design Emily Campbell joins Head of Insights Andrew Hogan in a conversation about how teams at Figma drive AI adoption that lasts.",
+    "evidence": "excerpt",
+    "id": "figma-figma-com-blog-how-leaders-are-approaching-ai-adoption-that-endures",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "nvidia",
+    "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+    "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+    "publishedAt": "2026-12-09T18:09:51Z",
+    "author": "Stephen Sachs",
+    "excerpt": "The NVIDIA Collective Communication Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When...",
+    "evidence": "excerpt",
+    "id": "nvidia-developer-nvidia-com-blog-solve-nccl-communication-issues-faster-with-runtim-ewwez0",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "Sites for Waking, Worlds for Dreaming: Daiki Fujita Portfolio 2026",
+    "url": "https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/",
+    "publishedAt": "Wed, 09 Dec 2026 16:20:01 +0000",
+    "author": "Daiki Fujita",
+    "excerpt": "A portfolio you can read two ways: in Awake mode, a single memory shard guides you through the work; in Dream mode, you make your way through a 3D dream to win the work back.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-12-09-daiki-fujita-portfolio-2026",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "css-tricks",
+    "title": "7 CSS Features I Use For Writing Concise Code",
+    "url": "https://css-tricks.com/7-css-features-for-concise-code/",
+    "publishedAt": "Wed, 09 Dec 2026 15:05:36 +0000",
+    "author": "Preethi",
+    "excerpt": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+    "evidence": "excerpt",
+    "id": "css-tricks-css-tricks-com-7-css-features-for-concise-code",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+    "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+    "publishedAt": "Wed, 09 Dec 2026 13:02:44 GMT",
+    "author": "Claire Vo",
+    "excerpt": "Watch now (39 mins) | 🎙️ Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-how-metaview-hit-90-ai-adoption-company",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "publishedAt": "Wed, 09 Dec 2026 18:00:00 GMT",
+    "author": "",
+    "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-violence-interventions-in-chatgpt",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "publishedAt": "Wed, 09 Dec 2026 16:00:00 GMT",
+    "author": "",
+    "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-mazda-openai-automotive-design-astra",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "publishedAt": "Wed, 09 Dec 2026 09:00:00 GMT",
+    "author": "",
+    "excerpt": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-how-much-water-and-electricity-does-ai-use",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "Build persistent agents with LangSmith Managed Agents",
+    "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+    "publishedAt": "Wed, 09 Dec 2026 18:13:27 GMT",
+    "author": "",
+    "excerpt": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-langsmith-managed-agents",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "publishedAt": "Wed, 09 Dec 2026 14:54:05 +0000",
+    "author": "Amit Katwala",
+    "excerpt": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-09-1151901-ai-2027-report-checke-yfzbu5",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Fraud prevention as a catalyst for growth",
+    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "publishedAt": "Wed, 09 Dec 2026 14:22:13 +0000",
+    "author": "MIT Technology Review Insights",
+    "excerpt": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-09-1148896-fraud-prevention-as-a-x2p5xz",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "The Download: AI maps the world, and reverse game theory",
+    "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+    "publishedAt": "Wed, 09 Dec 2026 13:10:00 +0000",
+    "author": "Thomas Macaulay",
+    "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-09-1151930-the-download-pokemon-vu7z61",
+    "retrievedAt": "2026-12-10T01:19:09.887Z"
   }
 ]
