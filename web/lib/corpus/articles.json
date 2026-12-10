@@ -46363,5 +46363,126 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-09-1151930-the-download-pokemon-vu7z61",
     "retrievedAt": "2026-12-10T01:19:09.887Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "Claude Prompting 2.0: 8 New Rules for Better Results",
+    "url": "https://uxplanet.org/claude-prompting-2-0-8-new-rules-for-better-results-b74ca67e8170?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Thu, 10 Dec 2026 12:42:32 GMT",
+    "author": "Nick Babich",
+    "excerpt": "Anthropic recently published an article covering common anti-patterns that negatively affect the performance of the latest Claude AI… Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-claude-prompting-2-0-8-new-rules-for-better-results-b74ca67e-v76x1o",
+    "retrievedAt": "2026-12-10T16:28:38.064Z"
+  },
+  {
+    "sourceId": "ibm-research",
+    "title": "Benevolent AI agent swarms can bend a rogue agent’s behavior",
+    "url": "https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior",
+    "publishedAt": "Thu, 10 Dec 2026 13:00:00 GMT",
+    "author": "",
+    "excerpt": "IBM researchers are investigating how AI agents themselves can help govern multi-agent systems.",
+    "evidence": "excerpt",
+    "id": "ibm-research-research-ibm-com-blog-ai-peer-pressure-swarms-of-benevolent-agents-can-9e5q2n",
+    "retrievedAt": "2026-12-10T16:28:38.064Z"
+  },
+  {
+    "sourceId": "dovetail",
+    "title": "What can we expect from AI and software building in 2027?",
+    "url": "https://dovetail.com/blog/product-predictions-2027/",
+    "publishedAt": "Thu, 10 Dec 2026 12:00:00 GMT",
+    "author": "",
+    "excerpt": "Feedback straight to code and other 2027 predictions.",
+    "evidence": "excerpt",
+    "id": "dovetail-dovetail-com-blog-product-predictions-2027",
+    "retrievedAt": "2026-12-10T16:28:38.064Z"
+  },
+  {
+    "sourceId": "builder",
+    "title": "Nano Banana 3 vs GPT Image 2.6: I Tested Both on 10 Everyday Tasks",
+    "url": "https://www.builder.io/blog/nano-banana-3-vs-gpt-image-2-6",
+    "publishedAt": "Thu, 10 Dec 2026 11:00:00 GMT",
+    "author": "",
+    "excerpt": "Nano Banana 3 or GPT Image 2.6? I ran both through 10 everyday image tasks, from headshots to posters. See every result full size and which to use when.",
+    "evidence": "excerpt",
+    "id": "builder-builder-io-blog-nano-banana-3-vs-gpt-image-2-6",
+    "retrievedAt": "2026-12-10T16:28:38.064Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "Less Noise, More Good Stuff: Introducing Codrops Discover",
+    "url": "https://tympanus.net/codrops/2026/12/10/introducing-discover/",
+    "publishedAt": "Thu, 10 Dec 2026 12:00:48 +0000",
+    "author": "Manoela Ilic",
+    "excerpt": "Meet Discover, a new place on Codrops to find the tools, resources and experiments worth knowing about on the creative web.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-12-10-introducing-discover",
+    "retrievedAt": "2026-12-10T16:28:38.064Z"
+  },
+  {
+    "sourceId": "css-tricks",
+    "title": "::highlight()",
+    "url": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+    "publishedAt": "Thu, 10 Dec 2026 15:11:28 +0000",
+    "author": "Sunkanmi Fafowora",
+    "excerpt": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+    "evidence": "excerpt",
+    "id": "css-tricks-css-tricks-com-almanac-pseudo-selectors-h-highlight",
+    "retrievedAt": "2026-12-10T16:28:38.064Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Monument",
+    "url": "https://www.awwwards.com/sites/monument",
+    "publishedAt": "Thu, 10 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "Monument is an independent production company from Salt Lake City, creating unscripted series, documentaries and reality TV for networks including HGTV, Hulu and Max.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-monument",
+    "retrievedAt": "2026-12-10T16:28:38.064Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Investing in San Francisco",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "publishedAt": "Thu, 10 Dec 2026 15:00:00 GMT",
+    "author": "",
+    "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-investing-in-san-francisco-housing",
+    "retrievedAt": "2026-12-10T16:28:38.064Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Honoring human rights defenders",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "publishedAt": "Thu, 10 Dec 2026 14:00:00 GMT",
+    "author": "",
+    "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-honoring-human-rights-defenders",
+    "retrievedAt": "2026-12-10T16:28:38.064Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "The Download: An AI doomsday forecast and the end of gas stations",
+    "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+    "publishedAt": "Thu, 10 Dec 2026 13:10:00 +0000",
+    "author": "Thomas Macaulay",
+    "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-10-1152196-the-download-ai-2027-smixju",
+    "retrievedAt": "2026-12-10T16:28:38.064Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "The EV transition is coming. What happens to gas stations?",
+    "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+    "publishedAt": "Thu, 10 Dec 2026 11:00:00 +0000",
+    "author": "Casey Crownhart",
+    "excerpt": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’ll probably be…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-10-1152063-gas-stations-closing",
+    "retrievedAt": "2026-12-10T16:28:38.064Z"
   }
 ]
