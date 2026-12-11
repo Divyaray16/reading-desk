@@ -46484,5 +46484,192 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-10-1152063-gas-stations-closing",
     "retrievedAt": "2026-12-10T16:28:38.064Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "Everybody is a sh*t designer: why design is being overlooked",
+    "url": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
+    "publishedAt": "Thu, 10 Dec 2026 20:37:14 GMT",
+    "author": "Rob Gill",
+    "excerpt": "Design needs to refocus to own coherence and broader thinking I was chatting to a friend last week about what happens when designers are under delivery pressure. The first corner that gets cut is tidying up their design files, resulting in a poor handoff to engineering. The consequences usually result in engineers making assumptions about things that were never tidied up. This is nothing new. Designers have been doing it for years. You could be a brilliant designer and still occasionally deliver a shit handover. Under pressure, almost everyone misses the mark. The gap between a really good designer and a shit designer is how much they care and understand about the person picking up the next job, and whether they see their impact on the bigger picture. I made the analogy of having your whole house renovated, with several different trades lined up one after another. The good ones leave",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-everybody-is-a-sh-t-designer-why-design-is-being-overlook-nkg163",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "I’ve seen this movie before: what past technology waves tell us about AI",
+    "url": "https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4",
+    "publishedAt": "Thu, 10 Dec 2026 20:36:39 GMT",
+    "author": "Serra Kiziltan",
+    "excerpt": "Lessons from earlier technology shifts and what they suggest about where AI is heading next. Successive technology waves through 4 recurring dynamics, 01-Novelty, 02-Overreeach, 03-Shakeout, 04-Infrastructure. Image by author. Every few years, a new technology arrives with the promise that it will change everything. I’ve watched that story play out several times, and it tends to follow a familiar script. One of the things I’ve always loved about emerging technology is that nobody quite knows what to do with it in the beginning. There are few established conventions and an incredible sense of freedom to experiment. The mentality is to go a little wild and see where the technology shows the most promise. I’ve experienced this across computational and parametric design, AR/VR, machine learning, natural language processing (NLP), computer vision and, more recently, generative and agentic",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-ive-seen-this-movie-before-what-past-technology-waves-tel-oewkew",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "Design, meet the lawyers",
+    "url": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4",
+    "publishedAt": "Thu, 10 Dec 2026 20:35:42 GMT",
+    "author": "Patrizia Bertini",
+    "excerpt": "Designers now have legal deliverables. DesignOps is best placed to own them, and to grow into RegOps. On 11 November 2026, the European Commission proposed the Digital Fairness Act . It would stop companies from designing websites and apps that trick or unfairly steer consumers. I recently argued that the interface is dissolving . Agents will build what users see and experience, and designers will shape meaning instead of pixels. There is a second force pushing design in the same direction. Most designers have not noticed it yet, and it comes with a deadline. Why are Europe and the US taking different roads? As if the speed of technology were not enough, it now comes wrapped in politics and regulation. American tech companies push the narrative of an AI race , where speed comes first. As I explored in Velocity over speed , speed only tells you how fast you move. Velocity also tells you",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-design-meet-the-lawyers-e4884ae1619b-source-rss-138adf9c44c-4",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "Form follows prompt",
+    "url": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4",
+    "publishedAt": "Thu, 10 Dec 2026 20:35:13 GMT",
+    "author": "Raoul Flaminzeanu",
+    "excerpt": "Riding the Fire Horse as we rewrite our jobs 2026 is the year of the Fire Horse, a fast and uncontrollable animal that goes where it wants. Apparently that is bad news for a tinkering, planning monkey like me, who likes to steer. The horoscope’s advice was simple: hold on. At the beginning of the year, I knew it would be a year of change. I was changing continents, and probably jobs too. Around me, industry and craft were changing fast. When I don’t know how to prepare, I turn to something that can inspire me to find a way through: friends, podcasts, and yes, horoscopes. Holding on is what this essay is about. It’s the loss of control I feel in my craft, my company, the design community, and across the whole industry. Buzz Usborne put it bluntly in Pick three : “AI is a chaos machine.” Abstract Illustration — Chaos theory, experiment that escalated too fast But what do you hold on to in",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-form-follows-prompt-3e8ddeb42f2e-source-rss-138adf9c44c-4",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "amazon-science",
+    "title": "Formally verifying authorization decisions with Verus",
+    "url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+    "publishedAt": "Thu, 10 Dec 2026 19:36:37 GMT",
+    "author": "",
+    "excerpt": "Mathematically proving that the Amazon Web Services authorization service does what it’s supposed to not only prevents bugs but enables more aggressive optimization and greater design flexibility.",
+    "evidence": "excerpt",
+    "id": "amazon-science-amazon-science-blog-formally-verifying-authorization-decisions-with-verus",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "amazon-science",
+    "title": "Shoring up the AutomationBench benchmark",
+    "url": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark",
+    "publishedAt": "Thu, 10 Dec 2026 19:34:56 GMT",
+    "author": "",
+    "excerpt": "New analysis shows that about 40% of AutomationBench’s 600 public tasks have verifier or instruction defects and need modification.",
+    "evidence": "excerpt",
+    "id": "amazon-science-amazon-science-blog-shoring-up-the-automationbench-benchmark",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "stripe",
+    "title": "Launch and grow your business faster with Stripe in Claude Duet",
+    "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+    "publishedAt": "Thu, 10 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster. Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances. Then, let Claude Duet plan and carry out that work for you.",
+    "evidence": "excerpt",
+    "id": "stripe-stripe-com-blog-launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "stripe",
+    "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
+    "url": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+    "publishedAt": "Thu, 10 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth, and total payment volume. Here’s what sets the fastest-growing AI companies apart.",
+    "evidence": "excerpt",
+    "id": "stripe-stripe-com-blog-inside-the-100-fastest-growing-ai-companies-on-stripe-insigh-lrk7x1",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "nvidia",
+    "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+    "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+    "publishedAt": "2026-12-10T17:00:00Z",
+    "author": "Richard Thomson",
+    "excerpt": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
+    "evidence": "excerpt",
+    "id": "nvidia-developer-nvidia-com-blog-develop-nvidia-optix-applications-faster-with-mockoptix",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "nvidia",
+    "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+    "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
+    "publishedAt": "2026-12-10T17:00:00Z",
+    "author": "Sushant Veer",
+    "excerpt": "Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
+    "evidence": "excerpt",
+    "id": "nvidia-developer-nvidia-com-blog-how-to-evaluate-autonomous-vehicle-behavior-and-sa-wxtmpj",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "microsoft-design",
+    "title": "OpenType to Unicode",
+    "url": "https://microsoft.design/articles/opentype-to-unicode/",
+    "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
+    "author": "",
+    "excerpt": "Expanding typographic support across languages and platforms. The post OpenType to Unicode appeared first on Microsoft Design .",
+    "evidence": "excerpt",
+    "id": "microsoft-design-microsoft-design-articles-opentype-to-unicode",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Yehor Herasymenko '26",
+    "url": "https://www.awwwards.com/sites/yehor-herasymenko-26",
+    "publishedAt": "Fri, 11 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "Nothing new here. Just familiar things, moved 3%.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-yehor-herasymenko-26",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Additional privacy information for Australian users",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "publishedAt": "Thu, 10 Dec 2026 12:00:00 GMT",
+    "author": "",
+    "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-policies-au-privacy-information",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "author": "",
+    "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-reconstructing-molecular-structures-with-ai",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "microsoft-research",
+    "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+    "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "publishedAt": "Fri, 11 Dec 2026 02:00:19 +0000",
+    "author": "Microsoft Research Team",
+    "excerpt": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. Explore seven Microsoft papers selected for oral presentation. The post Research Shaping the Future of AI: Microsoft at NeurIPS 2026 appeared first on Microsoft Research .",
+    "evidence": "excerpt",
+    "id": "microsoft-research-microsoft-com-en-us-research-blog-research-shaping-the-future-of-ueynhi",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "voiceflow",
+    "title": "Decagon AI Alternatives, Sorted by Who Owns the Agent",
+    "url": "https://www.voiceflow.com/blog/decagon-alternatives/",
+    "publishedAt": "Thu, 10 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Compare Decagon alternatives by who builds the agent, model choice, voice and pricing model: Voiceflow, Kore.ai, Cognigy, Agentforce, Fin, Ada and Sierra.",
+    "evidence": "excerpt",
+    "id": "voiceflow-voiceflow-com-blog-decagon-alternatives",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+    "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+    "publishedAt": "Thu, 10 Dec 2026 10:00:00 +0000",
+    "author": "MIT Technology Review",
+    "excerpt": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-10-1150376-roundtables-whats-wor-3ung1i",
+    "retrievedAt": "2026-12-11T08:21:59.863Z"
   }
 ]
