@@ -46671,5 +46671,192 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-10-1150376-roundtables-whats-wor-3ung1i",
     "retrievedAt": "2026-12-11T08:21:59.863Z"
+  },
+  {
+    "sourceId": "smashing",
+    "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+    "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+    "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
+    "author": "hello@smashingmagazine.com (Soumyo Chaki)",
+    "excerpt": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
+    "evidence": "excerpt",
+    "id": "smashing-smashingmagazine-com-2026-12-moving-beyond-flat-design-interactive-experiences",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "Your plane is built to withstand the worst. Why isn’t your product?",
+    "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
+    "publishedAt": "Fri, 11 Dec 2026 18:51:45 GMT",
+    "author": "Rita Kind-Envy",
+    "excerpt": "Lessons from aviation on how to fail in the best way. Continue reading on UX Collective »",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-your-plane-is-built-to-withstand-the-worst-why-isnt-your-wp8zxs",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "Claude Explore: The Beginning of Anthropic’s App Store",
+    "url": "https://uxplanet.org/claude-explore-the-beginning-of-anthropics-app-store-72048f2b2628?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Fri, 11 Dec 2026 14:30:36 GMT",
+    "author": "Nick Babich",
+    "excerpt": "Anthropic is moving towards releasing its own App Store Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-claude-explore-the-beginning-of-anthropics-app-store-72048f2-4itiwz",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "Claude 2.0: 5 New Features You Should Try",
+    "url": "https://uxplanet.org/claude-2-0-5-new-features-you-should-try-a11263ad7453?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Fri, 11 Dec 2026 12:33:37 GMT",
+    "author": "Nick Babich",
+    "excerpt": "Anthropic keeps shipping new Claude features like crazy, and over the last few weeks, they have released 5 great new features. Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-claude-2-0-5-new-features-you-should-try-a11263ad7453-source-aj5wqp",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "bradfrost",
+    "title": "Ben Callahan",
+    "url": "https://bradfrost.com/links/post/ben-callahan/",
+    "publishedAt": "2026-12-11T00:00:00Z",
+    "author": "",
+    "excerpt": "<p>Wooo! My pal <a href=\"https://bencallahan.com/\">Ben Callahan</a>'s book <a href=\"https://www.smashingmagazine.com/printed-books/maturing-design-systems/\">Design Systems Maturity</a> is finally out! Insta-buy.</p> <p>After many years of friendship and conference shenanigans, I finally had the privilege to collaborate with Ben on a client project earlier this year and got to see him apply all of the smarts wrapped up in this book. I continue to learn a TON from him, and know that you you will too.</p>",
+    "evidence": "excerpt",
+    "id": "bradfrost-bradfrost-com-links-post-ben-callahan",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "nvidia",
+    "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+    "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+    "publishedAt": "2026-12-11T22:35:56Z",
+    "author": "Ruchika Kharwar",
+    "excerpt": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
+    "evidence": "excerpt",
+    "id": "nvidia-developer-nvidia-com-blog-serve-more-shoppers-at-once-scale-your-retail-ai-a-s20zos",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "Derek Henry: Connecting the Physical and Digital Through Design",
+    "url": "https://tympanus.net/codrops/2026/12/11/derek-henry/",
+    "publishedAt": "Fri, 11 Dec 2026 14:02:20 +0000",
+    "author": "Derek Henry",
+    "excerpt": "From an AR app for the Anne Frank House to a Nike running installation in China, design that connects the physical and digital worlds.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-12-11-derek-henry",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "css-tricks",
+    "title": "Styling <audio> and <video> with CSS",
+    "url": "https://css-tricks.com/styling-audio-video-css/",
+    "publishedAt": "Fri, 11 Dec 2026 14:41:32 +0000",
+    "author": "Declan Chidlow",
+    "excerpt": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+    "evidence": "excerpt",
+    "id": "css-tricks-css-tricks-com-styling-audio-video-css",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+    "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+    "publishedAt": "Fri, 11 Dec 2026 19:15:38 GMT",
+    "author": "Claire Vo",
+    "excerpt": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-i-hated-gpt-62-gpt-63-astra-changed",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT",
+    "author": "",
+    "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-introducing-gpt-6-3-astra",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-business-customer-stories-mozilla-firefox-security",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
+    "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+    "publishedAt": "Sat, 12 Dec 2026 00:51:39 GMT",
+    "author": "",
+    "excerpt": "Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-december-2026-langchain-newsletter",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+    "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
+    "publishedAt": "Sat, 12 Dec 2026 00:42:46 GMT",
+    "author": "",
+    "excerpt": "LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-november-2026-langchain-newsletter",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Why dim software factories are the way forward",
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "publishedAt": "Fri, 11 Dec 2026 18:23:07 +0000",
+    "author": "Tariq Shaukat",
+    "excerpt": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-11-1152208-why-dim-software-fact-09yn2l",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+    "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+    "publishedAt": "Fri, 11 Dec 2026 13:10:00 +0000",
+    "author": "Thomas Macaulay",
+    "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-11-1152456-the-download-ai-ivf-b-ordl4l",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Four not-quite-breakthroughs that will shape 2027",
+    "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+    "publishedAt": "Fri, 11 Dec 2026 10:00:00 +0000",
+    "author": "Amy Nordrum",
+    "excerpt": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-11-1152143-2027-breakthroughs-or-1kx8sx",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+    "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+    "publishedAt": "Fri, 11 Dec 2026 10:00:00 +0000",
+    "author": "Jessica Hamzelou",
+    "excerpt": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-11-1152260-ai-is-infiltrating-iv-dtwjlv",
+    "retrievedAt": "2026-12-12T02:13:35.631Z"
   }
 ]
