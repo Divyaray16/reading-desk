@@ -46880,5 +46880,60 @@
     "evidence": "excerpt",
     "id": "lenny-lennysnewsletter-com-p-community-wisdom-feeling-underwater",
     "retrievedAt": "2026-12-12T17:47:39.742Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "Every blocker is a tool you haven’t built yet",
+    "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
+    "publishedAt": "Sun, 13 Dec 2026 00:33:57 GMT",
+    "author": "Matan Rosen",
+    "excerpt": "AI helps teams decide what to build, but designers need small tools of their own to get the details right. One small, annoying problem It was my first day at a new cybersecurity company, still in stealth mode. The company was about nine months in, with a working product and a handful of enterprise design partners. I got my computer and my new swag and started onboarding: logging in to every system, reading the docs, ordering lunch, meeting the people around me. The usual first-day things. Then I opened the platform to explore the product. Not two minutes had passed when this atrocity revealed itself to me. How long should one small fix take? My inner designer was annoyed. The disabled look, the misaligned handle in both states. How had nobody fixed this yet? It was staring me right in the face. Surely I could fix it. I’m a designer. I have AI. How long should a fix like this take? A",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb-1jh1bf",
+    "retrievedAt": "2026-12-13T07:22:40.270Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "How learning about code changed the way I design with AI",
+    "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
+    "publishedAt": "Sun, 13 Dec 2026 00:33:37 GMT",
+    "author": "Lai-Jing Chu",
+    "excerpt": "5 reasons why learning about code as a designer is still worth it. Continue reading on UX Collective »",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-how-learning-about-code-changed-the-way-i-design-with-ai-xpd38y",
+    "retrievedAt": "2026-12-13T07:22:40.270Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "An ever sharper tool",
+    "url": "https://uxdesign.cc/an-ever-sharper-tool-e995d832a72b?source=rss----138adf9c44c---4",
+    "publishedAt": "Sun, 13 Dec 2026 00:27:02 GMT",
+    "author": "Joe Alterio",
+    "excerpt": "When making sense of the world stops being a job The painter can no longer say that what he does is as the world looks to him because he cannot look at the world any more, it has been photographed too much and he has to say that he does something else. In former times a painter said he painted what he saw of course he didn’t but anyway he could say it, now he does not want to say it because seeing it is not interesting. Gertrude Stein, What Are Masterpieces, and Why Are There So Few of Them? I drew this as a toddler. It’s a topdown view of my bed, desk, and chair. The first time I moved up the payscale from professional creative to Manager of Professional Creatives, it felt like an odd fit. I liked doing the actual work. I was always happy to help others’ brilliance shine, but my ego troll inside felt greedily jealous. That was my job. I was born for it. My job is professional creative,",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-an-ever-sharper-tool-e995d832a72b-source-rss-138adf9c44c-4",
+    "retrievedAt": "2026-12-13T07:22:40.270Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "AI won’t tell you what you need to hear. Your idea sucks.",
+    "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
+    "publishedAt": "Sun, 13 Dec 2026 00:26:12 GMT",
+    "author": "Dan Maccarone",
+    "excerpt": "TResearch can reveal unexpected truths that an automated process might easily overlook. (created with prompts from Claude into Gemini) Research can confirm what you think, blow it up, or point you somewhere you hadn’t looked. All of that still requires a real person, the one thing a synthetic user leaves out. There’s a company called Listen Labs that sells user research with the tagline “user research without the user.” They pulled the users out of user research and nobody seems to care that they still charge you for the “user research.” While an AI can certainly conduct an interview, it cannot discern the actual moment a real person stops answering your questions and starts telling you something that wasn’t in the discussion guide or even close to your agenda. A human researcher hears that and digs deeper. An AI bot, however, just moves to the next question. Judy has an age, a job, and",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-42-uohexx",
+    "retrievedAt": "2026-12-13T07:22:40.270Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+    "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+    "publishedAt": "Sat, 12 Dec 2026 18:37:13 GMT",
+    "author": "",
+    "excerpt": "How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-second-frontier-of-intelligence",
+    "retrievedAt": "2026-12-13T07:22:40.270Z"
   }
 ]
