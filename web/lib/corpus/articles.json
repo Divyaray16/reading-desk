@@ -46968,5 +46968,49 @@
     "evidence": "excerpt",
     "id": "lenny-lennysnewsletter-com-p-a-grounding-conversation-on-what",
     "retrievedAt": "2026-12-13T23:32:20.079Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
+    "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+    "publishedAt": "Mon, 14 Dec 2026 12:10:16 GMT",
+    "author": "Fabricio Teixeira",
+    "excerpt": "Weekly curated resources for designers — thinkers and makers. “There is a kind of software I love, and it is getting harder to find. It does one job. It opens fast. It is the same tomorrow as it was today. After a week you stop noticing it, which is the best thing anyone can say about a tool.” A forklift to pick a daisy → By Jon Sabutis The Designer’s Guide to the Buttons → This book brings design back to designers. Learn to build reliable interfaces by exploring their evolution from Xerox Alto to Vision Pro. Over 500 illustrations from 180 apps and a guide to design systems. A great Christmas gift for UX/UI designers. [Sponsored] Editor picks Why do we hate greed but love getting rich? → Stop pretending and use the same word for everyone. By Nicole Alexandra Michaelis Form follows prompt → Riding the Fire Horse as we rewrite our jobs. By Raoul Flaminzeanu The human-centered approach",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-t-ii74xo",
+    "retrievedAt": "2026-12-14T12:50:18.308Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "I Tested GPT-6.3 Astra",
+    "url": "https://uxplanet.org/i-tested-gpt-6-3-astra-95e4cfbe9d40?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Mon, 14 Dec 2026 12:11:48 GMT",
+    "author": "Nick Babich",
+    "excerpt": "Everything you need to know about the latest AI model from OpenAI Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-i-tested-gpt-6-3-astra-95e4cfbe9d40-source-rss-819cc2aaeee0-4",
+    "retrievedAt": "2026-12-14T12:50:18.308Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "How to Turn Agents into UI Experts with Chromatic",
+    "url": "https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/",
+    "publishedAt": "Mon, 14 Dec 2026 08:31:46 +0000",
+    "author": "Varun Vachhar",
+    "excerpt": "Giving coding agents a way to check their own UI work, with Storybook stories, Chromatic checks and the Chromatic MCP.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-12-14-agents-ui-experts-chromatic",
+    "retrievedAt": "2026-12-14T12:50:18.308Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "publishedAt": "Mon, 14 Dec 2026 10:00:00 +0000",
+    "author": "James O'Donnell",
+    "excerpt": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-14-1152751-doctors-are-getting-p-o5jzhq",
+    "retrievedAt": "2026-12-14T12:50:18.308Z"
   }
 ]
