@@ -47815,5 +47815,170 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-16-1153290-introducing-ai-work",
     "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "Keeping a conversation honest",
+    "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+    "publishedAt": "Wed, 16 Dec 2026 22:42:22 GMT",
+    "author": "Maurizio Santamicone",
+    "excerpt": "I built an AI to remember a Yale symposium. The hard part was stopping it from making things up. Four-panel diagram. Panel 1: a single audio waveform of a panel recording. Panel 2: the model splits it into four anonymous voices, A to D, shown as coloured blocks on a timeline. Panel 3: a person wearing headphones plays a clip of each voice. Panel 4: each voice is assigned a role (moderator, panellist, someone added on the day) or marked as an audience member. Caption: the machine groups voices; a person who listened names them. Image by the author A symposium is a strange thing to try to remember. For two or three days, people who have thought hard about something sit in a room and talk. Some of it is prepared: a keynote, slides, a paper sent round beforehand. A lot of it isn’t. The best sentence of the day may come in the last ten minutes of a panel, in reply to a question from someone",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-keeping-a-conversation-honest-1b4a7708dd29-source-rss-138-nny9p1",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "AI made our prototypes look finished before anyone decided anything",
+    "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+    "publishedAt": "Wed, 16 Dec 2026 22:41:46 GMT",
+    "author": "Hoang Nguyen",
+    "excerpt": "Why I stopped a test our rules seemed to win, and what we’re trying instead of a better model. Continue reading on UX Collective »",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-ai-made-our-prototypes-look-finished-before-anyone-decide-rberxb",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "amazon-science",
+    "title": "Trusting the bytes: Automated formal verification at the machine code level",
+    "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+    "publishedAt": "Wed, 16 Dec 2026 21:39:50 GMT",
+    "author": "",
+    "excerpt": "LLMs are transforming formal verification into a tool that can validate code quickly and at scale, at both programming-language and machine level.",
+    "evidence": "excerpt",
+    "id": "amazon-science-amazon-science-blog-trusting-the-bytes-automated-formal-verification-6f3zl3",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "bradfrost",
+    "title": "Building design systems for an agentic future | Honest Design Talks",
+    "url": "https://bradfrost.com/links/post/building-design-systems-for-an-agentic-future-honest-design-talks/",
+    "publishedAt": "2026-12-15T00:00:00Z",
+    "author": "",
+    "excerpt": "<p>I joined Anfi on <a href=\"https://open.spotify.com/episode/4wYoY1jB0kLZG1EUyvF0iw\">Honest Design Talks</a> to talk about how design systems shape product work in the age of AI, and how to get AI to assemble a system's high-quality ingredients rather than invent its own.</p>",
+    "evidence": "excerpt",
+    "id": "bradfrost-bradfrost-com-links-post-building-design-systems-for-an-agentic-future-ho-bqgtii",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "julie-zhuo",
+    "title": "Agency in the age of agents",
+    "url": "https://lg.substack.com/p/agency-in-the-age-of-agents",
+    "publishedAt": "Wed, 16 Dec 2026 19:05:34 GMT",
+    "author": "Julie Zhuo",
+    "excerpt": "As agents take on more of our day-to-day work, what does it mean to have agency ? It’s a question with increasing urgency in our agentic world. I think of Viktor Frankl, who survived the Nazi concentration camps, and what he said in his book Man’s Search for Meaning : Subscribe to The Looking Glass for essays on building in the era of AI “Everything can be taken from a man but one thing: the last of the human freedoms—to choose one’s attitude in any given set of circumstances.” Life increasingly feels like it’s hurtling towards us at Formula 1 speeds, ways of working decaying as quickly as we adopt them. It’s so easy to be in reactive mode, scrambling about to keep order from devolving into chaos. And yet, and yet... Agency is mine, agency is a mindset. Recently in my LIT coaching circle, I learned about a framework called the Choice Matrix. I love it for its beauty and elegance in",
+    "evidence": "excerpt",
+    "id": "julie-zhuo-lg-substack-com-p-agency-in-the-age-of-agents",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "nvidia",
+    "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+    "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+    "publishedAt": "2026-12-16T17:00:00Z",
+    "author": "Bruce Hashemian",
+    "excerpt": "Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window...",
+    "evidence": "excerpt",
+    "id": "nvidia-developer-nvidia-com-blog-streaming-market-data-at-scale-with-nvidia-holosca-jquhpo",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "nvidia",
+    "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+    "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+    "publishedAt": "2026-12-16T17:00:00Z",
+    "author": "Shokoufeh Monejzi Kouchak",
+    "excerpt": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
+    "evidence": "excerpt",
+    "id": "nvidia-developer-nvidia-com-blog-making-agentic-artifact-distribution-more-secure-w-s3x859",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "nvidia",
+    "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+    "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+    "publishedAt": "2026-12-16T16:00:00Z",
+    "author": "Aditya Sahu",
+    "excerpt": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+    "evidence": "excerpt",
+    "id": "nvidia-developer-nvidia-com-blog-build-your-next-ai-project-using-open-models-on-nv-q3glhv",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-business-customer-stories-brex-daybreak-security-reviews",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "How we built raven-1 to evaluate million-token agent trajectories",
+    "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+    "publishedAt": "Wed, 16 Dec 2026 20:03:54 GMT",
+    "author": "",
+    "excerpt": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-how-we-built-raven-1-million-token-trajectories",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "raven-1: a model for evaluating agent trajectories",
+    "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+    "publishedAt": "Wed, 16 Dec 2026 18:58:50 GMT",
+    "author": "",
+    "excerpt": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-raven-1-evaluating-agent-trajectories",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "voiceflow",
+    "title": "Salesforce Agentforce Alternatives for Customer Support",
+    "url": "https://www.voiceflow.com/blog/agentforce-alternatives/",
+    "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "You don't have to use Agentforce with Salesforce Service Cloud. Compare seven AI support agents on handoff to your reps, who builds them, and price.",
+    "evidence": "excerpt",
+    "id": "voiceflow-voiceflow-com-blog-agentforce-alternatives",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "voiceflow",
+    "title": "Salesforce Agentforce Pricing 2026: What Support Teams Pay",
+    "url": "https://www.voiceflow.com/blog/agentforce-pricing/",
+    "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Agentforce costs $2 per conversation, $0.10 per action or $2 per resolution. See the math for 10,000 and 50,000 support conversations a month.",
+    "evidence": "excerpt",
+    "id": "voiceflow-voiceflow-com-blog-agentforce-pricing",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "voiceflow",
+    "title": "Genesys Alternatives: Switch, or Keep It and Add AI",
+    "url": "https://www.voiceflow.com/blog/genesys-alternatives/",
+    "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Compare Genesys alternatives two ways: replace it with NiCE CXone, Five9, Talkdesk or Amazon Connect, or keep Genesys and add an AI agent in front.",
+    "evidence": "excerpt",
+    "id": "voiceflow-voiceflow-com-blog-genesys-alternatives",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
+  },
+  {
+    "sourceId": "voiceflow",
+    "title": "Kore.ai Alternatives, Sorted by What You're Replacing",
+    "url": "https://www.voiceflow.com/blog/kore-ai-alternatives/",
+    "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Compare Kore.ai alternatives for customer support by what you're replacing: Voiceflow, NiCE Cognigy, Google, Agentforce, Ada, Decagon and Sierra.",
+    "evidence": "excerpt",
+    "id": "voiceflow-voiceflow-com-blog-kore-ai-alternatives",
+    "retrievedAt": "2026-12-16T22:55:49.470Z"
   }
 ]
