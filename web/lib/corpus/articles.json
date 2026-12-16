@@ -47650,5 +47650,170 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-15-1152991-the-download-robots-l-asnvim",
     "retrievedAt": "2026-12-16T04:57:29.208Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "AI isn’t to blame. The people who own it are.",
+    "url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+    "publishedAt": "Wed, 16 Dec 2026 07:34:32 GMT",
+    "author": "Allison Biesboer",
+    "excerpt": "What a decade in AI taught me about who to blame. Every week brings a new AI headline: stolen artwork, deepfakes, data centers draining water supplies, jobs vanishing overnight. It’s easy to point at AI as the villain. But after a decade of working with AI products, I think we’re aiming outrage at the wrong target. Before the boom I’ve worked with AI products for almost 10 years. In 2016, most companies were still climbing the analytics maturity ladder. Few were anywhere near the scale of data that would need massive data lakes and warehouses, let alone AI to search through them. AI wasn’t readily available to most businesses, either. The ladder to AI — an adaptation of Fusionwork’s model and one of IBM’s During my time at IBM, a few clients had started buying Watson-infused products. These were mostly machine learning features built into analytics tools, like legal software that helped",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f-s-gaznh6",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "How to Make Claude Code 10x Better",
+    "url": "https://uxplanet.org/how-to-make-claude-code-10x-better-d4908a4ed996?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Wed, 16 Dec 2026 12:21:58 GMT",
+    "author": "Nick Babich",
+    "excerpt": "Many people still think that the key to getting better results from Claude is writing better prompts. Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-how-to-make-claude-code-10x-better-d4908a4ed996-source-rss-8-elawle",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "ibm-research",
+    "title": "What if sharing memory could make AI smarter?",
+    "url": "https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter",
+    "publishedAt": "Wed, 16 Dec 2026 15:45:00 GMT",
+    "author": "",
+    "excerpt": "As memory becomes a bottleneck in AI, IBM researchers have developed architecture to reduce memory usage in looped transformers while improving performance.",
+    "evidence": "excerpt",
+    "id": "ibm-research-research-ibm-com-blog-what-if-sharing-memory-could-make-ai-smarter",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "lukew",
+    "title": "AI's Increasing Blast Radius",
+    "url": "https://www.lukew.com/ff/2177/ais-increasing-blast-radius",
+    "publishedAt": "Wed, 16 Dec 2026 14:00:00 +0000",
+    "author": "info@lukew.com (Luke Wroblewski)",
+    "excerpt": "Given how quickly coding agents have changed the way software gets built, it's understandable that most conversations about AI's impact focus there. When you open up the aperture though, it's pretty clear the blast radius of AI is much wider. A builder recently sent me a link to a 3D walkthrough of a cabin that captured the cabin before the walls were closed up, showing every stud along with the electrical, plumbing, and HVAC runs. Matterport, the company behind the walkthrough, only lets you view these online. There's no way to save one or run it off-line. And they don't make a Mac app. So I asked Intent to make one. Within minutes, the full walkthrough was stored and running locally in a native Mac OS app. That's the most obvious part of the blast radius: software development. Not that interesting anymore. Next I had Intent look up the plumbing, HVAC, and electrical codes for the",
+    "evidence": "excerpt",
+    "id": "lukew-lukew-com-ff-2177-ais-increasing-blast-radius",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "Building a 3D Chess Game with Animated Characters in Three.js and WebGPU",
+    "url": "https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/",
+    "publishedAt": "Wed, 16 Dec 2026 13:04:56 +0000",
+    "author": "Qinghe Ban",
+    "excerpt": "How Little Kingdom Chess was built with Three.js and WebGPU, from toon outlines and trampled grass to animated captures and a chess AI.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-12-16-3d-chess-game-threejs-webgpu",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "css-tricks",
+    "title": "Remixable Scrollytelling With Animation Timelines",
+    "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+    "publishedAt": "Wed, 16 Dec 2026 15:12:41 +0000",
+    "author": "Lee Meyer",
+    "excerpt": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+    "evidence": "excerpt",
+    "id": "css-tricks-css-tricks-com-scrollytelling-css-animation-timelines",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "css-tricks",
+    "title": "frame-sizing",
+    "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+    "publishedAt": "Tue, 15 Dec 2026 14:50:05 +0000",
+    "author": "Daniel Schwarz",
+    "excerpt": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+    "evidence": "excerpt",
+    "id": "css-tricks-css-tricks-com-almanac-properties-f-frame-sizing",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "product-talk",
+    "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+    "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+    "publishedAt": "Wed, 16 Dec 2026 14:05:00 GMT",
+    "author": "Teresa Torres",
+    "excerpt": "Reading an article is the easy part. The hard part is figuring out what it means for your team, your product and your week. That's why I created a discussion guide for Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+    "evidence": "excerpt",
+    "id": "product-talk-producttalk-org-where-discovery-starts-discussion-guide",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "product-talk",
+    "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+    "url": "https://www.producttalk.org/where-discovery-starts/",
+    "publishedAt": "Wed, 16 Dec 2026 14:00:00 GMT",
+    "author": "Teresa Torres",
+    "excerpt": "When it comes to the discovery habits , something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered . And they feel like they",
+    "evidence": "excerpt",
+    "id": "product-talk-producttalk-org-where-discovery-starts",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-business-customer-stories-deutsche-telekom-iaw",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+    "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+    "publishedAt": "Wed, 16 Dec 2026 14:10:00 +0000",
+    "author": "Thomas Macaulay",
+    "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-16-1148243-the-download-internet-gl77fu",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Bots have taken over the internet. The data confirms it",
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "publishedAt": "Wed, 16 Dec 2026 14:00:00 +0000",
+    "author": "Amit Katwala",
+    "excerpt": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-16-1153039-bots-have-taken-over-wzhq7x",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Modernizing enterprise infrastructure for AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "publishedAt": "Wed, 16 Dec 2026 13:30:00 +0000",
+    "author": "MIT Technology Review Insights",
+    "excerpt": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-16-1148691-modernizing-enterpris-c5y4lx",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Making data security an advantage in the AI era",
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "publishedAt": "Wed, 16 Dec 2026 13:00:00 +0000",
+    "author": "MIT Technology Review Insights",
+    "excerpt": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-16-1148156-making-data-security-el4z8r",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Introducing AI @ Work",
+    "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+    "publishedAt": "Wed, 16 Dec 2026 10:00:00 +0000",
+    "author": "Mat Honan",
+    "excerpt": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-16-1153290-introducing-ai-work",
+    "retrievedAt": "2026-12-16T15:52:52.804Z"
   }
 ]
