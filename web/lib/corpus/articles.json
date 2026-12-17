@@ -48167,5 +48167,71 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-17-1153529-rare-earth-metals-china",
     "retrievedAt": "2026-12-17T17:07:16.136Z"
+  },
+  {
+    "sourceId": "figma",
+    "title": "How we built a data ecosystem for AI agents",
+    "url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+    "publishedAt": "2026-12-17T21:13:00.000Z",
+    "author": "",
+    "excerpt": "Here’s how we surround our agents with context and skills for data science, making them more useful and trustworthy for our team.",
+    "evidence": "excerpt",
+    "id": "figma-figma-com-blog-how-we-built-a-data-ecosystem-for-ai-agents",
+    "retrievedAt": "2026-12-17T21:51:34.140Z"
+  },
+  {
+    "sourceId": "stripe",
+    "title": "The 10-year Stripe Atlas census: How AI is reshaping startups",
+    "url": "https://stripe.com/blog/atlas-10-year-census",
+    "publishedAt": "Thu, 17 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "We asked more than 1,000 Stripe Atlas founders who started companies over the past decade how AI has affected their decisions across hiring, fundraising, and spending. The data shows how much the work of starting and running a company has changed.",
+    "evidence": "excerpt",
+    "id": "stripe-stripe-com-blog-atlas-10-year-census",
+    "retrievedAt": "2026-12-17T21:51:34.140Z"
+  },
+  {
+    "sourceId": "nvidia",
+    "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+    "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+    "publishedAt": "2026-12-17T18:00:00Z",
+    "author": "Lavinia Ghita",
+    "excerpt": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
+    "evidence": "excerpt",
+    "id": "nvidia-developer-nvidia-com-blog-fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
+    "retrievedAt": "2026-12-17T21:51:34.140Z"
+  },
+  {
+    "sourceId": "nvidia",
+    "title": "Flexible Floating Point Precision and Analysis in CCCL",
+    "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+    "publishedAt": "2026-12-17T17:39:15Z",
+    "author": "Daniel Rodriguez",
+    "excerpt": "Choosing floating-point precision means balancing numerical accuracy and performance. But what if float isn’t precise enough, native double limits...",
+    "evidence": "excerpt",
+    "id": "nvidia-developer-nvidia-com-blog-flexible-floating-point-precision-and-analysis-in-cccl",
+    "retrievedAt": "2026-12-17T21:51:34.140Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "publishedAt": "Thu, 17 Dec 2026 17:00:00 GMT",
+    "author": "",
+    "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-global-post-election-report",
+    "retrievedAt": "2026-12-17T21:51:34.140Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+    "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+    "publishedAt": "Thu, 17 Dec 2026 18:30:17 +0000",
+    "author": "Jessica Hamzelou",
+    "excerpt": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-17-1153912-longevity-seekers-bad-77c78w",
+    "retrievedAt": "2026-12-17T21:51:34.140Z"
   }
 ]
