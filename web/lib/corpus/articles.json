@@ -48332,5 +48332,137 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-18-1154010-the-shocking-methane-camjhf",
     "retrievedAt": "2026-12-18T14:45:34.898Z"
+  },
+  {
+    "sourceId": "baymard",
+    "title": "The ROI of Good UX: Revenue, Savings, and How to Evaluate the Investment",
+    "url": "https://baymard.com/blog/roi-of-good-ux",
+    "publishedAt": "Wed, 16 Dec 2026 09:55:19 GMT",
+    "author": "Carl MacDonald",
+    "excerpt": "UX problems quietly drain revenue, yet UX often loses budget arguments. Discover how to build a defensible business case to prove financial return.",
+    "evidence": "excerpt",
+    "id": "baymard-baymard-com-blog-roi-of-good-ux",
+    "retrievedAt": "2026-12-18T19:32:42.660Z"
+  },
+  {
+    "sourceId": "amazon-science",
+    "title": "Finding communities in a token graph speeds up long-context LLM inference",
+    "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+    "publishedAt": "Fri, 18 Dec 2026 18:31:31 GMT",
+    "author": "",
+    "excerpt": "Grouping tokens by how they attend to one another lets a model read only the relevant parts of its memory without retraining, speeding up long-context generation by as much as 71%.",
+    "evidence": "excerpt",
+    "id": "amazon-science-amazon-science-blog-finding-communities-in-a-token-graph-speeds-up-l-ui61eb",
+    "retrievedAt": "2026-12-18T19:32:42.660Z"
+  },
+  {
+    "sourceId": "figma",
+    "title": "Jeetu Patel’s 10 rules for building AI products at scale",
+    "url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+    "publishedAt": "2026-12-18T14:00:00.000Z",
+    "author": "",
+    "excerpt": "Cisco’s President and Chief Product Officer shares his approach to sweating the details, giving designers a seat at the table, and building products people can’t help talking about.",
+    "evidence": "excerpt",
+    "id": "figma-figma-com-blog-jeetu-patels-10-rules",
+    "retrievedAt": "2026-12-18T19:32:42.660Z"
+  },
+  {
+    "sourceId": "nvidia",
+    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+    "publishedAt": "2026-12-18T17:00:00Z",
+    "author": "Alec Flowers",
+    "excerpt": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+    "evidence": "excerpt",
+    "id": "nvidia-developer-nvidia-com-blog-run-any-inference-engine-in-its-own-container-with-770gsz",
+    "retrievedAt": "2026-12-18T19:32:42.660Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "author": "",
+    "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-how-we-built-intelligent-ui",
+    "retrievedAt": "2026-12-18T19:32:42.660Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "author": "",
+    "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-introducing-gpt-live-1-2",
+    "retrievedAt": "2026-12-18T19:32:42.660Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-market-beyond-your-means",
+    "retrievedAt": "2026-12-18T19:32:42.660Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "ChatGPT can now see, hear, and speak",
+    "url": "https://openai.com/index/chatgpt-can-now-see-hear-and-speak",
+    "publishedAt": "Mon, 25 Sep 2023 07:00:00 GMT",
+    "author": "",
+    "excerpt": "We are beginning to roll out new voice and image capabilities in ChatGPT. They offer a new, more intuitive type of interface by allowing you to have a voice conversation or show ChatGPT what you’re talking about.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-chatgpt-can-now-see-hear-and-speak",
+    "retrievedAt": "2026-12-18T19:32:42.660Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "Why managed agents are the next big thing in agent building",
+    "url": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building",
+    "publishedAt": "Fri, 18 Dec 2026 16:18:24 GMT",
+    "author": "",
+    "excerpt": "Managed Agents gives developers a managed way to build, run, and deploy Deep Agents with built-in runtime, streaming, sandboxes, evals, memory, and auth.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-why-managed-agents-are-the-next-big-thing-in-agent-building",
+    "retrievedAt": "2026-12-18T19:32:42.660Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "Everything we shipped at Interrupt",
+    "url": "https://www.langchain.com/blog/interrupt-2026-overview",
+    "publishedAt": "Fri, 18 Dec 2026 16:15:36 GMT",
+    "author": "",
+    "excerpt": "From autonomous debugging to one-line deploys, here's every product LangChain launched at Interrupt 2026 to help teams build, test, and ship agents in production.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-interrupt-2026-overview",
+    "retrievedAt": "2026-12-18T19:32:42.660Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "Managed Agents is now in public beta",
+    "url": "https://www.langchain.com/blog/managed-deep-agents-is-now-in-public-beta",
+    "publishedAt": "Fri, 18 Dec 2026 16:13:17 GMT",
+    "author": "",
+    "excerpt": "Deploy Deep Agents to a managed LangSmith runtime with durable execution, memory, sandboxes, channels, evals, and production-ready infrastructure.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-managed-deep-agents-is-now-in-public-beta",
+    "retrievedAt": "2026-12-18T19:32:42.660Z"
+  },
+  {
+    "sourceId": "webaim",
+    "title": "Tips for Writing Clearly and Simply",
+    "url": "https://webaim.org/blog/tips-for-writing-clearly-and-simply/",
+    "publishedAt": "Fri, 18 Dec 2026 18:29:16 +0000",
+    "author": "Ellie Smith",
+    "excerpt": "Writing in clear and simple language is like ice skating. It looks effortless from the sidelines, but once you’re on the ice, you realize just how hard it is to keep your footing. Even the simplest paragraph requires careful attention to grammar. A recently updated list of writing guidelines can be found at the WebAIM Writing Clearly and Simply webpage. The latest additions to these guidelines (from using transition words to reading your writing aloud) have been compiled below.",
+    "evidence": "excerpt",
+    "id": "webaim-webaim-org-blog-tips-for-writing-clearly-and-simply",
+    "retrievedAt": "2026-12-18T19:32:42.660Z"
   }
 ]
