@@ -48508,5 +48508,38 @@
     "evidence": "excerpt",
     "id": "openai-cookbook-developers-openai-com-api-reference-resources-responses-methods-create",
     "retrievedAt": "2026-12-18T23:24:13.623Z"
+  },
+  {
+    "sourceId": "stripe",
+    "title": "Store and protect payment credentials with Stripe Vault",
+    "url": "https://stripe.com/blog/introducing-stripe-vault",
+    "publishedAt": "Fri, 18 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "Stripe has run a vault for over a decade, helping you reduce the PCI burden by keeping sensitive card credentials in Stripe. Today, we’re introducing Stripe Vault for every transaction, human or agentic, whether you process on Stripe or elsewhere.",
+    "evidence": "excerpt",
+    "id": "stripe-stripe-com-blog-introducing-stripe-vault",
+    "retrievedAt": "2026-12-19T04:11:27.493Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-business-customer-stories-abundance-wealth-counselors",
+    "retrievedAt": "2026-12-19T04:11:27.493Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-business-customer-stories-qodo",
+    "retrievedAt": "2026-12-19T04:11:27.493Z"
   }
 ]
