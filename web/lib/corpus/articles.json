@@ -48552,5 +48552,27 @@
     "evidence": "excerpt",
     "id": "awwwards-awwwards-com-sites-dwell-a-new-way-home",
     "retrievedAt": "2026-12-19T10:30:08.424Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+    "publishedAt": "Sat, 19 Dec 2026 16:10:03 GMT",
+    "author": "Kiyani",
+    "excerpt": "👋 Hello and welcome to this week’s edition of ✨ Community Wisdom ✨ a subscriber-only email, delivered every Saturday, highlighting the most helpful conversations in our members-only Slack community . Read more",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-community-wisdom-taming-ai-generated",
+    "retrievedAt": "2026-12-19T19:34:56.825Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "Patterns for building persistent agents",
+    "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+    "publishedAt": "Sat, 19 Dec 2026 17:04:47 GMT",
+    "author": "",
+    "excerpt": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-patterns-for-building-persistent-agents",
+    "retrievedAt": "2026-12-19T19:34:56.825Z"
   }
 ]
