@@ -48541,5 +48541,16 @@
     "evidence": "excerpt",
     "id": "openai-news-openai-com-business-customer-stories-qodo",
     "retrievedAt": "2026-12-19T04:11:27.493Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Dwell | A new way home",
+    "url": "https://www.awwwards.com/sites/dwell-a-new-way-home",
+    "publishedAt": "Sat, 19 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "An accessible, debt-free path to having a home and growing your wealth - no deposit, no mortgage.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-dwell-a-new-way-home",
+    "retrievedAt": "2026-12-19T10:30:08.424Z"
   }
 ]
