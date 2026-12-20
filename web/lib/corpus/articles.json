@@ -48574,5 +48574,27 @@
     "evidence": "excerpt",
     "id": "langchain-langchain-com-blog-patterns-for-building-persistent-agents",
     "retrievedAt": "2026-12-19T19:34:56.825Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "The rules we cite but never read",
+    "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
+    "publishedAt": "Sun, 20 Dec 2026 10:44:24 GMT",
+    "author": "Takuma Kakehi",
+    "excerpt": "Seven items, three clicks, and a 1948 fruit fly experiment: what happens when design rules get cited but never checked. Continue reading on UX Collective »",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-the-rules-we-cite-but-never-read-7e779d9e3801-source-rss-6a8mec",
+    "retrievedAt": "2026-12-20T14:07:48.102Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Baseline Studio",
+    "url": "https://www.awwwards.com/sites/baseline-studio",
+    "publishedAt": "Sun, 20 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "A studio site built on one idea: people decide what level you’re at before they understand what you do. Brand identity systems, designed and built in-house.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-baseline-studio",
+    "retrievedAt": "2026-12-20T14:07:48.102Z"
   }
 ]
