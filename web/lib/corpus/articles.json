@@ -48651,5 +48651,170 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-21-1154259-the-six-worst-technol-6jf8hj",
     "retrievedAt": "2026-12-21T12:40:51.392Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "Claude Projects 2.0: 6 Limitations You Need to Know",
+    "url": "https://uxplanet.org/claude-projects-2-0-6-limitations-you-need-to-know-8bfafda32f68?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Mon, 21 Dec 2026 14:50:33 GMT",
+    "author": "Nick Babich",
+    "excerpt": "Claude Projects have recently been completely revamped by Anthropic. Before the redesign, Claude Projects were essentially folders… Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-claude-projects-2-0-6-limitations-you-need-to-know-8bfafda32-vkpur2",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "ibm-research",
+    "title": "How a new hypernetwork enables LLMs to get answers by voting",
+    "url": "https://research.ibm.com/blog/how-a-new-hypernetwork-enables-llms-to-get-answers-by-voting",
+    "publishedAt": "Mon, 21 Dec 2026 13:00:00 GMT",
+    "author": "",
+    "excerpt": "The “distributional hypernetwork” allows models to temporarily create different versions of themselves to answer an input on the fly, without retraining.",
+    "evidence": "excerpt",
+    "id": "ibm-research-research-ibm-com-blog-how-a-new-hypernetwork-enables-llms-to-get-answe-hngbbf",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "amazon-science",
+    "title": "Extremely sparse supervision in LLM post-training",
+    "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
+    "publishedAt": "Mon, 21 Dec 2026 19:08:37 GMT",
+    "author": "",
+    "excerpt": "In on-policy distillation of reasoning models, keeping the teacher's feedback on just one or two tokens per trajectory can match or beat feedback on every token.",
+    "evidence": "excerpt",
+    "id": "amazon-science-amazon-science-blog-extremely-sparse-supervision-in-llm-post-training",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "amazon-science",
+    "title": "Amazon Research Awards recipients announced",
+    "url": "https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced",
+    "publishedAt": "Mon, 21 Dec 2026 18:22:09 GMT",
+    "author": "",
+    "excerpt": "Awardees represent more than 33 universities in 5 countries. Recipients have access to Amazon public datasets, along with AWS AI/ML services and tools.",
+    "evidence": "excerpt",
+    "id": "amazon-science-amazon-science-research-awards-latest-news-spring-2026-amazon-resear-cxsexc",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "lukew",
+    "title": "Learning Through Malleable Software",
+    "url": "https://www.lukew.com/ff/2178/learning-through-malleable-software",
+    "publishedAt": "Mon, 21 Dec 2026 14:00:00 +0000",
+    "author": "info@lukew.com (Luke Wroblewski)",
+    "excerpt": "We all learn, but each of us learns a bit differently. Yet for most of history, we've had to learn using whatever format a textbook author or course creator chose. Today's AI models upend that by letting people bend learning material into whatever form works best for them. Back in April 2023, I worked on a project that made use of the immense adaptability and world knowledge inside large language models to create custom learning experiences. We never took the project forward, but our prototypes gave me an early look at how different learning feels when the material adapts to you. One example taught you to solo on guitar by starting with a song you wanted to learn. It would gradually introduce scales and phrases that were relevant to that song, rather than forcing you to learn these fundamentals up front. Today, this kind of learning is something anyone can do with frontier AI models.",
+    "evidence": "excerpt",
+    "id": "lukew-lukew-com-ff-2178-learning-through-malleable-software",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "Designing for Memory: 197 Historias Ilustradas, from Book to Web",
+    "url": "https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/",
+    "publishedAt": "Mon, 21 Dec 2026 15:49:08 +0000",
+    "author": "Ismael Martínez",
+    "excerpt": "Turning a book about the lives of Uruguay’s forcibly disappeared into a digital experience for new generations.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-12-21-197-historias-ilustradas",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+    "publishedAt": "Mon, 21 Dec 2026 21:09:52 GMT",
+    "author": "Lenny Rachitsky",
+    "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-how-i-ai-opus-56-and-sonnet-56-review",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+    "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+    "publishedAt": "Mon, 21 Dec 2026 20:38:06 GMT",
+    "author": "Claire Vo",
+    "excerpt": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-opus-56-sonnet-great-code-bad-ideas",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "publishedAt": "Mon, 21 Dec 2026 14:00:00 GMT",
+    "author": "",
+    "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-voyager",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "publishedAt": "Mon, 21 Dec 2026 06:00:00 GMT",
+    "author": "",
+    "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-gpt-ada-physics",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "publishedAt": "Mon, 21 Dec 2026 05:44:00 GMT",
+    "author": "",
+    "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-next-generation-game-development",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "publishedAt": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-introducing-gpt-6-2-cyber",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Firmware Vulnerability Research With Codex",
+    "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+    "publishedAt": "Thu, 10 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-business-learn-firmware-vulnerability-research-with-codex",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "publishedAt": "Mon, 21 Dec 2026 19:26:41 +0000",
+    "author": "James O'Donnell",
+    "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-21-1154381-why-biologists-sense-6qpxdc",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+    "publishedAt": "Mon, 21 Dec 2026 13:10:00 +0000",
+    "author": "Thomas Macaulay",
+    "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-21-1154297-the-download-ai-metha-qcatch",
+    "retrievedAt": "2026-12-21T21:29:11.849Z"
   }
 ]
