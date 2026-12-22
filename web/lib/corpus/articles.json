@@ -48992,5 +48992,60 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-22-1154532-the-download-worst-te-f2eykc",
     "retrievedAt": "2026-12-22T18:51:55.998Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "How to survive (and thrive) in content in 2027",
+    "url": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
+    "publishedAt": "Tue, 22 Dec 2026 22:25:09 GMT",
+    "author": "Rita Kind-Envy",
+    "excerpt": "Becoming a more successful writer next year will have little to do with writing. Here’s a plan, and a little help from Aristotle. Continue reading on UX Collective »",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-how-to-survive-and-thrive-in-content-in-2027-d7825f38724c-rrneua",
+    "retrievedAt": "2026-12-22T23:42:05.416Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "Goodbye Arc",
+    "url": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
+    "publishedAt": "Tue, 22 Dec 2026 22:23:53 GMT",
+    "author": "Samuel Wong",
+    "excerpt": "Why the little details made Arc feel like mine The Browser Company announced that Arc for Mac and Windows will stop working on today, 22 December 2026. I started using Arc 4 years ago. When I sat down to write this, I kept writing down what I love about Arc. I keep wanting to write down the features, like a changelog of a dead app. That’s not why it got under my skin. Arc showed me that small choices can give people a sense of ownership. The colour picker made the browser feel like mine before I’d opened a tab; the Arc card made me feel part of something. Those details didn’t just make Arc nicer to use. They made me care about it. Something magical and personal Back in 2022. When I first installed Arc, I expected it to ask me to import my stuff from Chrome or bookmarks. I came from Firefox at that time. Instead, it asked me to pick my favourite colour and a texture. For a browser?! I",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-goodbye-arc-069510a6d25a-source-rss-138adf9c44c-4",
+    "retrievedAt": "2026-12-22T23:42:05.416Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "publishedAt": "Tue, 22 Dec 2026 19:00:00 GMT",
+    "author": "",
+    "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-chatgpt-financial-services-updates",
+    "retrievedAt": "2026-12-22T23:42:05.416Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "publishedAt": "Tue, 22 Dec 2026 12:00:00 GMT",
+    "author": "",
+    "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-openai-safety-cases-update",
+    "retrievedAt": "2026-12-22T23:42:05.416Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "How to Build a Company Coding Agent with LangSmith",
+    "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+    "publishedAt": "Tue, 22 Dec 2026 22:56:20 GMT",
+    "author": "",
+    "excerpt": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-how-to-build-a-company-coding-agent",
+    "retrievedAt": "2026-12-22T23:42:05.416Z"
   }
 ]
