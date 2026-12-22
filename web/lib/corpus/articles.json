@@ -48893,5 +48893,104 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-22-1154348-mit-technology-review-9x5oaj",
     "retrievedAt": "2026-12-22T11:03:54.152Z"
+  },
+  {
+    "sourceId": "smashing",
+    "title": "Designing AI Recommendations Users Can Own",
+    "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+    "publishedAt": "Tue, 22 Dec 2026 13:00:00 GMT",
+    "author": "hello@smashingmagazine.com (Victor Yocco)",
+    "excerpt": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
+    "evidence": "excerpt",
+    "id": "smashing-smashingmagazine-com-2026-12-designing-ai-recommendations-users-can-own",
+    "retrievedAt": "2026-12-22T18:51:55.998Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "Opus 5.6 for UI Design",
+    "url": "https://uxplanet.org/opus-5-6-for-ui-design-36c8bbf8a13b?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Tue, 22 Dec 2026 16:44:26 GMT",
+    "author": "Nick Babich",
+    "excerpt": "Anthropic just released its new state-of-the-art AI model, Opus 5.6. And the product design community’s response to this model has been… Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-opus-5-6-for-ui-design-36c8bbf8a13b-source-rss-819cc2aaeee0-4",
+    "retrievedAt": "2026-12-22T18:51:55.998Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "How to Get the Most Out of Opus 5.6",
+    "url": "https://uxplanet.org/how-to-get-the-most-out-of-opus-5-6-a482a1d8a8ad?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Tue, 22 Dec 2026 12:24:06 GMT",
+    "author": "Nick Babich",
+    "excerpt": "Anthropic has just released its latest and most powerful Claude AI model, Opus 5.6. Alongside the model’s release, the company also… Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-how-to-get-the-most-out-of-opus-5-6-a482a1d8a8ad-source-rss-9hu6du",
+    "retrievedAt": "2026-12-22T18:51:55.998Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "Building The Spark: A Composable Particle System, Rebuilt for WebGPU",
+    "url": "https://tympanus.net/codrops/2026/12/22/the-spark/",
+    "publishedAt": "Tue, 22 Dec 2026 16:20:18 +0000",
+    "author": "Ethan Chiu",
+    "excerpt": "Rebuilding The Monolith's composable particle system with WebGPU compute and TSL, and what a full interactive short needed from it.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-12-22-the-spark",
+    "retrievedAt": "2026-12-22T18:51:55.998Z"
+  },
+  {
+    "sourceId": "css-tricks",
+    "title": "What’s !important Newsletter #24",
+    "url": "https://css-tricks.com/newsletter/whats-important-24/",
+    "publishedAt": "Tue, 22 Dec 2026 15:29:10 +0000",
+    "author": "Geoff Graham",
+    "excerpt": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! What’s !important Newsletter #24 originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+    "evidence": "excerpt",
+    "id": "css-tricks-css-tricks-com-newsletter-whats-important-24",
+    "retrievedAt": "2026-12-22T18:51:55.998Z"
+  },
+  {
+    "sourceId": "smart-interface",
+    "title": "Where Designers Are Critically Needed In 2027",
+    "url": "https://smart-interface-design-patterns.com/articles/where-designers-are-critically-needed-2027/",
+    "publishedAt": "Tue, 22 Dec 2026 00:00:00 +0000",
+    "author": "Vitaly Friedman",
+    "excerpt": "<p>There is a Mickey Mouse movie <a href=\"https://www.imdb.com/title/tt0032455/\">Fantasia</a> that was released in 1940. In it, Mickey is an apprentice who is tired of carrying buckets of water. So while the sorcerer is away, he puts on the magic hat and <strong>brings a broom to life to do chores for him</strong>.</p> <p>It works beautifully, until it doesn’t. When the tank of water is full, the broom just keeps going — again and again. Mickey Mouse <strong>doesn’t know how to stop it</strong>, and when he chops it with an axe, every splinter turns into a new broom, each carrying even more water. Eventually the entire room is flooded, and only when the sorcerer returns, he finds the way to break the spell.</p> <h2 id=\"users-let-ai-do-the-chores-for-them\" tabindex=\"-1\">Users Let AI Do The Chores For Them <a class=\"header-anchor\"",
+    "evidence": "excerpt",
+    "id": "smart-interface-smart-interface-design-patterns-com-articles-where-designers-are-cr-i2dyyb",
+    "retrievedAt": "2026-12-22T18:51:55.998Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+    "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+    "publishedAt": "Tue, 22 Dec 2026 13:31:57 GMT",
+    "author": "Lenny Rachitsky",
+    "excerpt": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-why-ai-is-creating-a-boom-of-new",
+    "retrievedAt": "2026-12-22T18:51:55.998Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "publishedAt": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-opening-an-openai-office-in-canada",
+    "retrievedAt": "2026-12-22T18:51:55.998Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+    "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+    "publishedAt": "Tue, 22 Dec 2026 13:10:00 +0000",
+    "author": "Thomas Macaulay",
+    "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-22-1154532-the-download-worst-te-f2eykc",
+    "retrievedAt": "2026-12-22T18:51:55.998Z"
   }
 ]
