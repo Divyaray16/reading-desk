@@ -48860,5 +48860,38 @@
     "evidence": "excerpt",
     "id": "openai-news-openai-com-business-customer-stories-hebbia-gpt-6-3-astra",
     "retrievedAt": "2026-12-22T03:03:57.620Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Loopsii",
+    "url": "https://www.awwwards.com/sites/loopsii",
+    "publishedAt": "Tue, 22 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "Loopsii is the all-in-one app for freelancers: CRM, project management, time tracking, AI notes from client calls and dictation.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-loopsii",
+    "retrievedAt": "2026-12-22T11:03:54.152Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "AI in science: 5 existential questions, answered",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "publishedAt": "Tue, 22 Dec 2026 10:00:00 +0000",
+    "author": "Daniel Grushkin",
+    "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-22-1151371-ai-science-5-existent-knj0ke",
+    "retrievedAt": "2026-12-22T11:03:54.152Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "MIT Technology Review’s most popular stories of 2026",
+    "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+    "publishedAt": "Tue, 22 Dec 2026 10:00:00 +0000",
+    "author": "The Editors",
+    "excerpt": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold,…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-22-1154348-mit-technology-review-9x5oaj",
+    "retrievedAt": "2026-12-22T11:03:54.152Z"
   }
 ]
