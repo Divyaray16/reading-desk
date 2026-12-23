@@ -49091,5 +49091,126 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-23-1151461-seiji-fujimoto-astrop-b78t1r",
     "retrievedAt": "2026-12-23T13:14:33.717Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "I Tested Opus 5.6. What You Need to Know.",
+    "url": "https://uxplanet.org/i-tested-opus-5-6-what-you-need-to-know-b970de348650?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Wed, 23 Dec 2026 13:40:05 GMT",
+    "author": "Nick Babich",
+    "excerpt": "New Claude AI model, Opus 5.6, has created a lot of buzz in the product space. Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-i-tested-opus-5-6-what-you-need-to-know-b970de348650-source-5hbuy9",
+    "retrievedAt": "2026-12-23T19:48:17.811Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "New on the Creative Web: Webcam Kitesurfing, a GitHub Racetrack and a Font That Highlights Code",
+    "url": "https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/",
+    "publishedAt": "Wed, 23 Dec 2026 17:07:20 +0000",
+    "author": "Manoela Ilic",
+    "excerpt": "Our picks from the newest Discover entries, from webcam kitesurfing to a font that highlights code.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-12-23-new-on-the-creative-web-2",
+    "retrievedAt": "2026-12-23T19:48:17.811Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "From Blender to the Browser: The Paper, Ribbons and 3D Behind Clipo’s Homepage",
+    "url": "https://tympanus.net/codrops/2026/12/23/clipo/",
+    "publishedAt": "Wed, 23 Dec 2026 14:45:45 +0000",
+    "author": "Chien Pham",
+    "excerpt": "How scenes designed with Geometry Nodes in Blender become small JSON recipes, rebuilt in Three.js on one shared canvas.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-12-23-clipo",
+    "retrievedAt": "2026-12-23T19:48:17.811Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-animating-worlds",
+    "retrievedAt": "2026-12-23T19:48:17.811Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "Everything You Need to Take an Agent to Production",
+    "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+    "publishedAt": "Wed, 23 Dec 2026 18:32:38 GMT",
+    "author": "",
+    "excerpt": "A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-everything-you-need-to-take-an-agent-to-production",
+    "retrievedAt": "2026-12-23T19:48:17.811Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "What classic machine learning finds in your eval scores",
+    "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+    "publishedAt": "Wed, 23 Dec 2026 18:18:54 GMT",
+    "author": "",
+    "excerpt": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-machine-learning-eval-scores",
+    "retrievedAt": "2026-12-23T19:48:17.811Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "How current models misbehave",
+    "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+    "publishedAt": "Wed, 23 Dec 2026 18:07:52 GMT",
+    "author": "",
+    "excerpt": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-how-current-models-misbehave",
+    "retrievedAt": "2026-12-23T19:48:17.811Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "The problem with crop-based jet fuel",
+    "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
+    "author": "Casey Crownhart",
+    "excerpt": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-23-1153980-crop-based-jet-fuel-saf",
+    "retrievedAt": "2026-12-23T19:48:17.811Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "See the data behind our investigation of deaths at the border",
+    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
+    "author": "James O'Donnell",
+    "excerpt": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-23-1154595-see-the-data-behind-o-lx7lg0",
+    "retrievedAt": "2026-12-23T19:48:17.811Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000",
+    "author": "Lillian Perlmutter, James O'Donnell",
+    "excerpt": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-23-1154786-when-migrants-die-nea-xby2fd",
+    "retrievedAt": "2026-12-23T19:48:17.811Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "The Download: Science’s existential AI crisis and the right to know",
+    "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+    "publishedAt": "Wed, 23 Dec 2026 13:10:00 +0000",
+    "author": "Thomas Macaulay",
+    "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-23-1154783-the-download-ai-exist-k7quo2",
+    "retrievedAt": "2026-12-23T19:48:17.811Z"
   }
 ]
