@@ -49047,5 +49047,49 @@
     "evidence": "excerpt",
     "id": "langchain-langchain-com-blog-how-to-build-a-company-coding-agent",
     "retrievedAt": "2026-12-22T23:42:05.416Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "The Aviator",
+    "url": "https://www.awwwards.com/sites/the-aviator",
+    "publishedAt": "Wed, 23 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "The Aviator is a browser game with two ways to fly. Chill mode is about dodging trouble. Shoot'em up mode hands you the guns and fills the sky with enemies and explosions.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-the-aviator",
+    "retrievedAt": "2026-12-23T13:14:33.717Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+    "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+    "publishedAt": "Wed, 23 Dec 2026 13:02:43 GMT",
+    "author": "Claire Vo",
+    "excerpt": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-how-microsoft-fixed-copilot-and-why",
+    "retrievedAt": "2026-12-23T13:14:33.717Z"
+  },
+  {
+    "sourceId": "openai-cookbook",
+    "title": "Prompt engineering guide",
+    "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+    "publishedAt": "Mon, 21 Jul 2025 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Prompt engineering with few-shot prompting, message formatting, and more.",
+    "evidence": "excerpt",
+    "id": "openai-cookbook-developers-openai-com-api-docs-guides-prompt-engineering",
+    "retrievedAt": "2026-12-23T13:14:33.717Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "This astrophysicist’s techniques could reveal the very first stars",
+    "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+    "publishedAt": "Wed, 23 Dec 2026 10:00:00 +0000",
+    "author": "Jonathan O'Callaghan",
+    "excerpt": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-23-1151461-seiji-fujimoto-astrop-b78t1r",
+    "retrievedAt": "2026-12-23T13:14:33.717Z"
   }
 ]
