@@ -49223,5 +49223,16 @@
     "evidence": "excerpt",
     "id": "ux-collective-uxdesign-cc-design-wrapped-2026-the-year-ai-made-us-rethink-what-desi-v6xswt",
     "retrievedAt": "2026-12-23T23:59:25.038Z"
+  },
+  {
+    "sourceId": "openai-news",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "evidence": "excerpt",
+    "id": "openai-news-openai-com-index-surprising-agent-behavior-in-eim1",
+    "retrievedAt": "2026-12-24T05:51:43.121Z"
   }
 ]
