@@ -49322,5 +49322,49 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-25-1151688-tiny-trackers-unlocki-sqfn35",
     "retrievedAt": "2026-12-25T13:12:32.743Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "A product manager’s 24 reflections on 2026",
+    "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
+    "publishedAt": "Fri, 25 Dec 2026 19:21:35 GMT",
+    "author": "Adrian H. Raudaschl",
+    "excerpt": "and why I had to learn to trust my stupid meat brain 2026 — harness engineering, spec driven development, persistence, agentic misalignment, connectors, swarms, recursive self improvement, AGI, oh my! And all of it landing as I was also going through some big changes, hanging up my individual contributor status as a product manager and becoming a manager/director. The end of an era and the start of a whole new set of challenges. It was also the first year I finally connected my knowledge ( second brain ) into an AI system that actively participates in almost every facet of my entire life. Which has been both incredible and absolutely mentally assaulting. At one point in July I caught myself reading something and thinking “that would be good for my second brain”, rather than my own. When did building knowledge for an AI become more important than for myself? Reflecting back, the year",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-a-product-managers-24-reflections-on-2026-7f9a01c1eadd-so-gi98fk",
+    "retrievedAt": "2026-12-25T19:35:56.256Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "Human-led is a losing brand",
+    "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
+    "publishedAt": "Fri, 25 Dec 2026 19:20:31 GMT",
+    "author": "Dan Maccarone",
+    "excerpt": "The tool gets you the competent version. The hour that makes it good is the part nobody can download. Your clients are building their own prototypes now. Make them good, or get out of the way. An inevitable question from a client finally came up recently. My client asked me why he would pay me when he has the same AI I do? He’s got the same models, can prompt them all day for free, get an outcome that sort of resembles what he’s looking to make, and he can have the same fights with Claude I can. It’s a fair question. After a little back and forth, he came to his own conclusion. He was paying for my judgment. He was paying for a person who can tell the machine’s good answers from its bad ones. Unfortunately, most designers are taking the opposite approach. Many are refusing to touch AI , and they’re proud of avoiding it in order not to stifle their creativity. In a survey of UK",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-human-led-is-a-losing-brand-85f27e10cbf8-source-rss-138ad-jksjsp",
+    "retrievedAt": "2026-12-25T19:35:56.256Z"
+  },
+  {
+    "sourceId": "ux-planet",
+    "title": "I Tested Opus 5.6 at Every Effort Level for UI Design",
+    "url": "https://uxplanet.org/i-tested-opus-5-6-at-every-effort-level-for-ui-design-a59e602f76a4?source=rss----819cc2aaeee0---4",
+    "publishedAt": "Fri, 25 Dec 2026 16:51:58 GMT",
+    "author": "Nick Babich",
+    "excerpt": "I was curious about how different effort levels impact the quality of UI design that Opus 5.6 Continue reading on UX Planet »",
+    "evidence": "excerpt",
+    "id": "ux-planet-uxplanet-org-i-tested-opus-5-6-at-every-effort-level-for-ui-design-a59e60-fucihu",
+    "retrievedAt": "2026-12-25T19:35:56.256Z"
+  },
+  {
+    "sourceId": "openai-cookbook",
+    "title": "Codex Prompting Guide",
+    "url": "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide/",
+    "publishedAt": "Wed, 25 Feb 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Prompt a coding agent to edit a React component, compare two tools in the Responses API, and verify the result without running generated code.",
+    "evidence": "excerpt",
+    "id": "openai-cookbook-developers-openai-com-cookbook-examples-codex-codex-prompting-guide",
+    "retrievedAt": "2026-12-25T19:35:56.256Z"
   }
 ]
