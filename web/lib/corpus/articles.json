@@ -49388,5 +49388,16 @@
     "evidence": "excerpt",
     "id": "svpg-svpg-com-2027-the-year-of-the-product-model",
     "retrievedAt": "2026-12-26T21:28:25.376Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "The danger of delegating UX research synthesis to AI",
+    "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+    "publishedAt": "Sun, 27 Dec 2026 14:03:39 GMT",
+    "author": "Minh N. Ly",
+    "excerpt": "Why even factually accurate AI-generated summaries can mislead product teams, and how to safeguard the reasoning behind their decisions. A coherent synthesis can conceal the complexity of the evidence from which it was constructed. (Photo: AI-generated illustration) As a UX practitioner, I have seen the gains in research efficiency firsthand. For one consumer-facing client in the fast-moving consumer goods (FMCG) sector, a few hundred user surveys once took a team of ten researchers a week to review. Today, AI can process thousands of such surveys in less than an afternoon. The gains extend beyond surveys. With multimodal models, research materials that once required extensive manual analysis, such as user interview recordings, can now be processed at scale. Research cycles that previously spanned months can be completed within weeks, while the volume of user feedback a product team can",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-the-danger-of-delegating-ux-research-synthesis-to-ai-d743-qhj91y",
+    "retrievedAt": "2026-12-27T15:55:00.997Z"
   }
 ]
