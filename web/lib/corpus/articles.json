@@ -49432,5 +49432,16 @@
     "evidence": "excerpt",
     "id": "svpg-svpg-com-year-of-the-product-model",
     "retrievedAt": "2026-12-28T00:41:04.702Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "VONDER",
+    "url": "https://www.awwwards.com/sites/vonder",
+    "publishedAt": "Mon, 28 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "An intelligent eyewear company built around presence, elegance, and privacy.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-vonder",
+    "retrievedAt": "2026-12-28T07:47:58.055Z"
   }
 ]
