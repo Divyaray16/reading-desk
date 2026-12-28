@@ -49443,5 +49443,71 @@
     "evidence": "excerpt",
     "id": "awwwards-awwwards-com-sites-vonder",
     "retrievedAt": "2026-12-28T07:47:58.055Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "My favorite design in the Japanese New Year",
+    "url": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
+    "publishedAt": "Mon, 28 Dec 2026 10:23:59 GMT",
+    "author": "Hiroshi Sato / 佐藤 仁",
+    "excerpt": "On not asking “Why?” five times Continue reading on UX Collective »",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-my-favorite-design-in-the-japanese-new-year-07920fe20150-waegzd",
+    "retrievedAt": "2026-12-28T18:41:01.766Z"
+  },
+  {
+    "sourceId": "codrops",
+    "title": "Fast Forward: The Extraordinary Story of FFmpeg and the People Behind It",
+    "url": "https://tympanus.net/codrops/2026/12/28/ffmpeg-history/",
+    "publishedAt": "Mon, 28 Dec 2026 13:23:58 +0000",
+    "author": "Manoela Ilic",
+    "excerpt": "How a project started by Fabrice Bellard in 2000 became a cornerstone of digital media, and the people and community behind it.",
+    "evidence": "excerpt",
+    "id": "codrops-tympanus-net-codrops-2026-12-28-ffmpeg-history",
+    "retrievedAt": "2026-12-28T18:41:01.766Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+    "publishedAt": "Mon, 28 Dec 2026 16:01:03 GMT",
+    "author": "Lenny Rachitsky",
+    "excerpt": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-how-i-ai-inside-microsofts-bet-on",
+    "retrievedAt": "2026-12-28T18:41:01.766Z"
+  },
+  {
+    "sourceId": "lenny",
+    "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+    "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+    "publishedAt": "Mon, 28 Dec 2026 13:02:52 GMT",
+    "author": "Claire Vo",
+    "excerpt": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+    "evidence": "excerpt",
+    "id": "lenny-lennysnewsletter-com-p-inside-looms-ai-playbook-codex-cursor",
+    "retrievedAt": "2026-12-28T18:41:01.766Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "This invisible light could make indoor air safer",
+    "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "publishedAt": "Mon, 28 Dec 2026 10:00:00 +0000",
+    "author": "Niba",
+    "excerpt": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-28-1151713-far-uvc-invisible-lig-axa6w0",
+    "retrievedAt": "2026-12-28T18:41:01.766Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "What’s next in space for 2027",
+    "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+    "publishedAt": "Mon, 28 Dec 2026 10:00:00 +0000",
+    "author": "Jenna Ahart",
+    "excerpt": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-28-1154199-whats-next-in-space-for-2027",
+    "retrievedAt": "2026-12-28T18:41:01.766Z"
   }
 ]
