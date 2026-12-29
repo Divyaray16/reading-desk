@@ -49520,5 +49520,126 @@
     "evidence": "excerpt",
     "id": "ux-planet-uxplanet-org-10-plugins-that-will-10x-your-claude-b6003a31b6f6-source-rss-qgl808",
     "retrievedAt": "2026-12-29T02:13:18.669Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Route 66 - Centennial",
+    "url": "https://www.awwwards.com/sites/route-66-centennial",
+    "publishedAt": "Tue, 29 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "An immersive digital road trip celebrating 100 years of Route 66, combining editorial storytelling with interactive 3D maps to explore the people, places and stories of the Mother Road.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-route-66-centennial",
+    "retrievedAt": "2026-12-29T10:31:23.161Z"
+  },
+  {
+    "sourceId": "openai-cookbook",
+    "title": "Codex Prompting Guide",
+    "url": "https://developers.openai.com/cookbook/examples/codex/prompting/readme/",
+    "publishedAt": "Wed, 25 Feb 2026 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Prompt a coding agent to edit a React component, compare two tools in the Responses API, and verify the result without running generated code.",
+    "evidence": "excerpt",
+    "id": "openai-cookbook-developers-openai-com-cookbook-examples-codex-prompting-readme",
+    "retrievedAt": "2026-12-29T10:31:23.161Z"
+  },
+  {
+    "sourceId": "openai-cookbook",
+    "title": "Modernizing your Codebase with Codex",
+    "url": "https://developers.openai.com/cookbook/examples/codex/reporting_parity/readme/",
+    "publishedAt": "Wed, 19 Nov 2025 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Find a rounding error with Codex, compare a new reporting job with a fixed reference, and plan a COBOL migration around parity tests.",
+    "evidence": "excerpt",
+    "id": "openai-cookbook-developers-openai-com-cookbook-examples-codex-reporting-parity-readme",
+    "retrievedAt": "2026-12-29T10:31:23.161Z"
+  },
+  {
+    "sourceId": "openai-cookbook",
+    "title": "Keep costs low & accuracy high",
+    "url": "https://developers.openai.com/api/docs/guides/reasoning?api-mode=responses",
+    "publishedAt": "Mon, 21 Jul 2025 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Manage reasoning costs by limiting the number of tokens a model can generate.",
+    "evidence": "excerpt",
+    "id": "openai-cookbook-developers-openai-com-api-docs-guides-reasoning-api-mode-responses",
+    "retrievedAt": "2026-12-29T10:31:23.161Z"
+  },
+  {
+    "sourceId": "openai-cookbook",
+    "title": "Verifying gpt-oss implementations",
+    "url": "https://developers.openai.com/cookbook/articles/gpt-oss/verifying-implementations/readme/",
+    "publishedAt": "Mon, 11 Aug 2025 00:00:00 GMT",
+    "author": "",
+    "excerpt": "The OpenAI gpt-oss models are introducing a lot of new concepts to the open-model ecosystem and getting them to perform as expected might take some time. This g",
+    "evidence": "excerpt",
+    "id": "openai-cookbook-developers-openai-com-cookbook-articles-gpt-oss-verifying-implement-odx71g",
+    "retrievedAt": "2026-12-29T10:31:23.161Z"
+  },
+  {
+    "sourceId": "openai-cookbook",
+    "title": "Fine-tuning with gpt-oss and Hugging Face Transformers",
+    "url": "https://developers.openai.com/cookbook/examples/gpt-oss/fine_tuning/readme/",
+    "publishedAt": "Tue, 05 Aug 2025 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Authored by: Edward Beeching, Quentin Gallouédec, and Lewis Tunstall Large reasoning models like OpenAI o3 generate a chain-of-thought to improve the accuracy a",
+    "evidence": "excerpt",
+    "id": "openai-cookbook-developers-openai-com-cookbook-examples-gpt-oss-fine-tuning-readme",
+    "retrievedAt": "2026-12-29T10:31:23.161Z"
+  },
+  {
+    "sourceId": "openai-cookbook",
+    "title": "How to run gpt-oss locally with Ollama",
+    "url": "https://developers.openai.com/cookbook/articles/gpt-oss/run-locally-ollama/readme/",
+    "publishedAt": "Tue, 05 Aug 2025 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Use Ollama to run OpenAI’s gpt-oss models on your PC or Mac. You can chat with the model in a terminal, call it from Python, or connect it to the OpenAI Agents",
+    "evidence": "excerpt",
+    "id": "openai-cookbook-developers-openai-com-cookbook-articles-gpt-oss-run-locally-ollama-readme",
+    "retrievedAt": "2026-12-29T10:31:23.161Z"
+  },
+  {
+    "sourceId": "openai-cookbook",
+    "title": "Monitor project usage and costs with the Admin API",
+    "url": "https://developers.openai.com/cookbook/examples/completions_usage_api/readme/",
+    "publishedAt": "Tue, 14 Jan 2025 00:00:00 GMT",
+    "author": "",
+    "excerpt": "Compare two days of completions usage and project costs, follow page cursors, and reconcile daily USD amounts with line items.",
+    "evidence": "excerpt",
+    "id": "openai-cookbook-developers-openai-com-cookbook-examples-completions-usage-api-readme",
+    "retrievedAt": "2026-12-29T10:31:23.161Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+    "url": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+    "publishedAt": "Tue, 29 Dec 2026 03:12:48 GMT",
+    "author": "",
+    "excerpt": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-towards-automating-eval-engineering",
+    "retrievedAt": "2026-12-29T10:31:23.161Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "How will we know when we’ve found life beyond Earth?",
+    "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000",
+    "author": "Michael Marshall",
+    "excerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-29-1152476-biosignatures-how-wil-u3yyds",
+    "retrievedAt": "2026-12-29T10:31:23.161Z"
+  },
+  {
+    "sourceId": "mit-technology-review",
+    "title": "Four predictions for cybersecurity in 2027",
+    "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000",
+    "author": "Matthew King",
+    "excerpt": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+    "evidence": "excerpt",
+    "id": "mit-technology-review-technologyreview-com-2026-12-29-1154954-four-predictions-for-xly1zs",
+    "retrievedAt": "2026-12-29T10:31:23.161Z"
   }
 ]
