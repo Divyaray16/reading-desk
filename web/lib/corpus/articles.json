@@ -49641,5 +49641,49 @@
     "evidence": "excerpt",
     "id": "mit-technology-review-technologyreview-com-2026-12-29-1154954-four-predictions-for-xly1zs",
     "retrievedAt": "2026-12-29T10:31:23.161Z"
+  },
+  {
+    "sourceId": "smashing",
+    "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+    "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+    "publishedAt": "Tue, 29 Dec 2026 10:00:00 GMT",
+    "author": "hello@smashingmagazine.com (Mythili Raju)",
+    "excerpt": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combining the two helps uncover more accessibility issues.",
+    "evidence": "excerpt",
+    "id": "smashing-smashingmagazine-com-2026-12-manual-vs-automated-accessibility-testing",
+    "retrievedAt": "2026-12-29T18:34:46.694Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "Decoding the future: the evolution of human experience",
+    "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+    "publishedAt": "Tue, 29 Dec 2026 10:29:05 GMT",
+    "author": "Rachel Kobetz",
+    "excerpt": "What happens when ubiquitous intelligence expands what we can experience, what we can create, and what we can imagine? A Few Beats Ahead · kobewan × OpenAI, AI-generated, 2026 At the end of the first Decoding the Future , I mentioned that I’d been experimenting with ChatGPT as a research assistant. Three and a half years later, ChatGPT helped me research, write, and edit this one. I developed the argument, chose the examples, and directed the illustrations, which ChatGPT generated. I thought that warranted a mention at the beginning. On December 21, Anthropic published the results of an experiment in slowing down the development of artificial intelligence ⁠. For fourteen days, researchers could use a new frontier model for safety research while restricting its use in making future models more capable. Two days later, OpenAI published an update on the acceleration of AI research ⁠. By",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-decoding-the-future-the-evolution-of-human-experience-8f3-4kavpk",
+    "retrievedAt": "2026-12-29T18:34:46.694Z"
+  },
+  {
+    "sourceId": "ux-collective",
+    "title": "I wrote my own AI syllabus. Here’s what the second half taught me.",
+    "url": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
+    "publishedAt": "Tue, 29 Dec 2026 10:28:35 GMT",
+    "author": "Lisa Liu",
+    "excerpt": "Two live AI demos, evals, and new respect for every teacher who ever planned a lesson for me When my last article went up in late October, I was three weeks into an AI learning plan that I planned to finish by Nov 22 so I could get my job applications out the door. It’s now the end of December. Ask any teacher or manager what happens to focus around the holidays, and you’ll understand why I’m not terribly upset about it. If you’re new here: this summer I kept seeing the same AI skills in job posts and in the feeds of designers I follow. I wanted to transform myself into a senior product designer who wants to stop dreading AI and embrace it. So I compiled these resources, put them into Claude, and asked it to build me a personalized learning plan. I studied 40 hrs a week/7 days a week, doing everything from understanding AI context and building actual agents to writing articles here on",
+    "evidence": "excerpt",
+    "id": "ux-collective-uxdesign-cc-i-wrote-my-own-ai-syllabus-heres-what-the-second-half-tau-bas9fr",
+    "retrievedAt": "2026-12-29T18:34:46.694Z"
+  },
+  {
+    "sourceId": "langchain",
+    "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+    "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+    "publishedAt": "Tue, 29 Dec 2026 16:00:02 GMT",
+    "author": "",
+    "excerpt": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.",
+    "evidence": "excerpt",
+    "id": "langchain-langchain-com-blog-engineering-leaders-roi",
+    "retrievedAt": "2026-12-29T18:34:46.694Z"
   }
 ]
