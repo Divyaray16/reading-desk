@@ -49839,5 +49839,27 @@
     "evidence": "excerpt",
     "id": "ux-collective-uxdesign-cc-gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb-sou-jlutk3",
     "retrievedAt": "2027-01-01T00:02:38.022Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Orchestrated",
+    "url": "https://www.awwwards.com/sites/orchestrated",
+    "publishedAt": "Fri, 01 Jan 2027 00:00:00 +0000",
+    "author": "",
+    "excerpt": "My motion-first portfolio. A WebGL world that lights up and responds, with blissful micro interactions and generative sound.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-orchestrated",
+    "retrievedAt": "2027-01-01T07:54:49.696Z"
+  },
+  {
+    "sourceId": "awwwards",
+    "title": "Andreas Portfolio",
+    "url": "https://www.awwwards.com/sites/andreas-portfolio",
+    "publishedAt": "Thu, 31 Dec 2026 00:00:00 +0000",
+    "author": "",
+    "excerpt": "Design engineer portfolio inspired by the sky, where texture, typography, layout, interactions and animation come together to create a precise yet playful experience with a feeling.",
+    "evidence": "excerpt",
+    "id": "awwwards-awwwards-com-sites-andreas-portfolio",
+    "retrievedAt": "2027-01-01T07:54:49.696Z"
   }
 ]
